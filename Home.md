@@ -1,1 +1,1 @@
-Welcome to the wd_s wiki!
+Welcome to the wd_s wiki! Your contributions are welcome. 
