@@ -37,11 +37,13 @@ Returns true if a blog has more than 1 category.
 
 Usage:
 ```
+<?php
 if ( _s_categorized_blog() ) {
 	// There are several categories
 } else {
 	// There is only one category
 }
+?>
 ```
 
 Output: There is no output; this template tag returns `true` or `false` depending on the number of categories present on a site.
@@ -51,7 +53,7 @@ Output: There is no output; this template tag returns `true` or `false` dependin
 
 Flush out the transients used in _s_categorized_blog.
 
-Usage: `add_action( 'save_post', '_s_category_transient_flusher' );`
+Usage: `<?php add_action( 'save_post', '_s_category_transient_flusher' ); ?>`
 
 Output: No output. By hooking into `save_post`, we are assured that the transient is flushed each time a post is saved.
 
