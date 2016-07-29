@@ -13,7 +13,7 @@ Output:
 ```
 <span class="posted-on">Posted on <a href="http://wdunderscores.dev/2013/01/07/sticky/" rel="bookmark"><time class="entry-date published updated" datetime="2013-01-07T07:07:21+00:00">January 7, 2013</time></a></span>
 
-<span class="byline"> by <span class="author vcard"><a class="url fn n" href="http://cmc.underscores/author/webdevstudios/">WebDevStudios</a></span></span>
+<span class="byline"> by <span class="author vcard"><a class="url fn n" href="http://wdunderscores.dev/author/webdevstudios/">WebDevStudios</a></span></span>
 ```
 
 ## Entry Footer
@@ -206,7 +206,7 @@ Output: `http://wdunderscores.dev/wp-content/themes/wd_s/assets/images/placehold
 
 Get an attachment ID from it's URL.
 
-Usage: `<?php echo _s_get_attachment_id_from_url( 'http://cmc.underscores/wp-content/uploads/2013/03/man-of-steel.jpg' ); ?>`
+Usage: `<?php echo _s_get_attachment_id_from_url( 'http://wdunderscores.dev/wp-content/uploads/2013/03/man-of-steel.jpg' ); ?>`
 
 Output: `1040`
 
