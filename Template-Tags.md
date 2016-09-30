@@ -181,14 +181,14 @@ echo _s_get_the_excerpt( array(
 
 Output: `If this were the post excerpt, it would be cut...`
 
-## Echo Post Image
-`_s_do_post_image`
+## Post Image
+`_s_get_post_image`
 
-Echo an image, no matter what. If no featured image is set, a fallback image will be used in its place.
+Get an image, no matter what. If no featured image is set, a fallback image will be used in its place.
 
 The template tag takes a parameter for the desired image size.
 
-Usage: `<?php _s_do_post_image( 'thumbnail' ); ?>`
+Usage: `<?php echo _s_get_post_image( 'thumbnail' ); ?>`
 
 Output: `<img src="http://wdunderscores.dev/wp-content/themes/wd_s/assets/images/placeholder.png" class="attachment-thumbnail wp-post-image" alt="Sticky">`
 
@@ -210,12 +210,12 @@ Usage: `<?php echo _s_get_attachment_id_from_url( 'http://wdunderscores.dev/wp-c
 
 Output: `1040`
 
-## Echo Copyright Text
-`_s_do_copyright_text`
+## Get Copyright Text
+`_s_get_copyright_text`
 
-Echo the copyright text saved in the Customizer. If no text is saved in the customizer, nothing displays on the front-end.
+Get the copyright text saved in the Customizer. If no text is saved in the customizer, nothing displays on the front-end.
 
-Usage: `<?php _s_do_copyright_text(); ?>`
+Usage: `<?php echo _s_get_copyright_text(); ?>`
 
 Output: `<span class="copyright-text">This is some <strong>very important</strong> copyright text and it contains <a href="http://www.webdevstudios.com" title="a link to another site">a link!</a></span>`
 
@@ -250,12 +250,12 @@ Output:
 </div>
 ```
 
-## Echo Mobile Navigation Menu
-`_s_do_mobile_navigation_menu`
+## Get Mobile Navigation Menu
+`_s_get_mobile_navigation_menu`
 
 Output the mobile navigation menu. This first looks for a menu saved to the Mobile menu; if no menu is found, we default to the Primary menu.
 
-Usage: `<?php _s_do_mobile_navigation_menu(); ?>`
+Usage: `<?php echo _s_get_mobile_navigation_menu(); ?>`
 
 Output:
 ```
