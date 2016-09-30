@@ -275,7 +275,7 @@ Output:
 ## Get Social Links (via Customizer)
 `_s_get_social_network_links`
 
-Retrieve the social links saved in the customizer.
+Retrieve the social links saved in the [customizer](https://github.com/WebDevStudios/wd_s/wiki/Customizer).
 
 Usage: `<?php echo _s_get_social_network_links(); ?>`
 
