@@ -271,3 +271,46 @@ Output:
 	</div>
 </nav>
 ```
+
+## Get Social Links (via Customizer)
+`_s_get_social_network_links`
+
+Retrieve the social links saved in the customizer.
+
+Usage: `<?php echo _s_get_social_network_links(); ?>`
+
+Output:
+```
+<ul class="social-icons">
+	<li class="social-icon facebook">
+		<a href="https://www.facebook.com/webdevstudios">
+			<svg class="icon icon-facebook-square" aria-hidden="true"><title>Link to Facebook</title><use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-facebook-square"></use></svg>
+			<span class="screen-reader-text">Link to Facebook</span>
+		</a>
+	</li><!-- .social-icon -->
+	<li class="social-icon googleplus">
+		<a href="https://plus.google.com/105579373371978156818">
+			<svg class="icon icon-googleplus-square" aria-hidden="true"><title>Link to Googleplus</title><use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-googleplus-square"></use></svg>
+		<span class="screen-reader-text">Link to Googleplus</span>
+		</a>
+	</li><!-- .social-icon -->
+	<li class="social-icon instagram">
+		<a href="http://www.instagram.com/name-here">
+			<svg class="icon icon-instagram-square" aria-hidden="true"><title>Link to Instagram</title><use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-instagram-square"></use></svg>							
+			<span class="screen-reader-text">Link to Instagram</span>
+		</a>
+	</li><!-- .social-icon -->
+	<li class="social-icon linkedin">
+		<a href="https://www.linkedin.com/company/webdevstudios-llc-">
+			<svg class="icon icon-linkedin-square" aria-hidden="true"><title>Link to Linkedin</title><use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-linkedin-square"></use></svg>			
+			<span class="screen-reader-text">Link to Linkedin</span>
+		</a>
+	</li><!-- .social-icon -->
+	<li class="social-icon twitter">
+		<a href="https://twitter.com/webdevstudios">
+			<svg class="icon icon-twitter-square" aria-hidden="true"><title>Link to Twitter</title><use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-twitter-square"></use></svg>					
+			<span class="screen-reader-text">Link to Twitter</span>
+		</a>
+	</li><!-- .social-icon -->
+</ul>
+```
