@@ -18,4 +18,4 @@ This is utilized with `_s_get_social_network_links()` within the [template tags]
 
 ## Footer Customization
 
-The text added here will show up beneath the menu in the footer. If you would like to adjust the mark-up, it is within `_s_get_copyright_text()`.
+The text added here will show up beneath the menu in the footer. If you would like to adjust the mark-up, it is within `_s_get_copyright_text()` in the [template tags](https://github.com/WebDevStudios/wd_s/wiki/Template-Tags) file.
