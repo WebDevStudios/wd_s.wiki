@@ -64,7 +64,7 @@ Flush out the transients used in _s_categorized_blog.
 **Location:** /inc/hooks.php
 
 ## Display SVG Image
-`_s_do_svg`
+`_s_display_svg`
 
 Displays SVG markup for a supplied set of arguments.
 
