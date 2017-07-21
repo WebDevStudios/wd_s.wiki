@@ -63,43 +63,15 @@ Flush out the transients used in _s_categorized_blog.
 
 **Location:** /inc/hooks.php
 
-## Return SVG Image
-`_s_get_svg`
-
-Return SVG markup for a supplied set of arguments. Can be echoed or stored as a variable.
-
-**Usage:**
-```
-<?php
-$icon = _s_get_svg( array(
-		'icon'  => 'facebook-square',
-		'title' => __( 'Facebook square icon', '_s' ),
-		'desc'  => __( 'A rounded square version of the Facebook logo', '_s' ),
-	)
-);
-
-echo $icon;
-?>
-```
-
-**Output:**
-```
-<svg class="icon icon-facebook-square" aria-hidden="true">
-	<title>Facebook square icon</title>
-	<desc>A rounded square version of the Facebook logo</desc>
-	<use xlink:href="#icon-facebook-square"></use>
-</svg>
-```
-
-## Echo SVG Image
+## Display SVG Image
 `_s_do_svg`
 
-Echo SVG markup for a supplied set of arguments.
+Displays SVG markup for a supplied set of arguments.
 
 Usage:
 ```
 <?php
-_s_do_svg( array(
+_s_display_svg( array(
 		'icon'  => 'facebook-square',
 		'title' => __( 'Facebook square icon', '_s' ),
 		'desc'  => __( 'A rounded square version of the Facebook logo', '_s' ),
@@ -116,6 +88,8 @@ Output:
 	<use xlink:href="#icon-facebook-square"></use>
 </svg>
 ```
+
+**Location:** /inc/template-tags.php
 
 ## Return Trimmed Title
 `_s_get_the_title`
