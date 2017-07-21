@@ -244,27 +244,6 @@ Output:
 </div>
 ```
 
-## Get Mobile Navigation Menu
-`_s_get_mobile_navigation_menu`
-
-Output the mobile navigation menu. This first looks for a menu saved to the Mobile menu; if no menu is found, we default to the Primary menu.
-
-Usage: `<?php echo _s_get_mobile_navigation_menu(); ?>`
-
-Output:
-```
-<nav id="mobile-menu" class="mobile-nav-menu">
-	<button class="close-mobile-menu"><span class="screen-reader-text">Close menu</span><svg class="icon icon-close" aria-hidden="true"><title>close</title><use xlink:href="#icon-close"></use></svg></button>
-
-	<div class="menu-menu-1-container">
-		<ul id="primary-menu" class="menu dropdown mobile-nav">
-			<li class="menu-item menu-item-type-custom menu-item-object-custom current-menu-item current_page_item menu-item-home menu-item-15">
-				<a href="http://wdunderscores.dev/"><span>Home</span></a>
-			</li>
-		</ul>
-	</div>
-</nav>
-```
 
 ## Display Social Links (via Customizer)
 `_s_display_social_network_links`
