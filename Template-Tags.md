@@ -235,7 +235,9 @@ Echo the copyright text saved in the Customizer.
 **Usage:** `<?php _s_display_copyright_text(); ?>`
 
 **Output:**
-`<span class="copyright-text">This is some <strong>very important</strong> copyright text and it contains <a href="http://www.webdevstudios.com" title="a link to another site">a link!</a></span>`
+```
+<span class="copyright-text">This is some <strong>very important</strong> copyright text and it contains <a href="http://www.webdevstudios.com" title="a link to another site">a link!</a></span>
+```
 
 **Location:** /inc/template-tags.php
 
