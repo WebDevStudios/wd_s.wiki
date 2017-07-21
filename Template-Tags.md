@@ -122,7 +122,7 @@ Output:
 
 Trim the title length. If the title length is trimmed, append the `more` value to the end of the title.
 
-Usage:
+**Usage:**
 ```
 <?php
 echo _s_get_the_title( array(
@@ -133,14 +133,16 @@ echo _s_get_the_title( array(
 ?>
 ```
 
-Output: `If this were a long post title, it would cut...`
+**Output:** `If this were a long post title, it would cut...`
+
+**Location:** /inc/template-tags.php
 
 ## Custom Read More Link
 `_s_content_more_link`
 
 Customize "Read More" string on <!-- more --> with the_content();
 
-Usage:
+**Usage:**
 ```
 <?php
 function _s_content_more_link() {
@@ -150,14 +152,16 @@ add_filter( 'the_content_more_link', '_s_content_more_link' );
 ?>
 ```
 
-Output: `<a class="more-link" href="http://wdunderscores.dev/2013/03/15/more-tag/">Read More…</a>`
+**Output:** `<a class="more-link" href="http://wdunderscores.dev/2013/03/15/more-tag/">Read More…</a>`
+
+**Location:** /inc/hooks.php
 
 ## Custom Excerpt More Output
 `_s_excerpt_more`
 
 Customize the [...] on `the_excerpt()`
 
-Usage:
+**Usage:**
 ```
 <?php
 function _s_excerpt_more( $more ) {
@@ -167,14 +171,16 @@ add_filter( 'excerpt_more', '_s_excerpt_more' );
 ?>
 ```
 
-Output: `<a class="more-link" href="http://wdunderscores.dev/2013/01/11/markup-and-formatting/">Read more…</a>`
+**Output:** `<a class="more-link" href="http://wdunderscores.dev/2013/01/11/markup-and-formatting/">Read more…</a>`
+
+**Location:** /inc/hooks.php
 
 ## Trim Excerpt Length
 `_s_get_the_excerpt`
 
 Limit the excerpt length.
 
-Usage:
+**Usage:**
 ```
 <?php
 echo _s_get_the_excerpt( array(
@@ -185,7 +191,9 @@ echo _s_get_the_excerpt( array(
 ?>
 ```
 
-Output: `If this were the post excerpt, it would be cut...`
+**Output:** `If this were the post excerpt, it would be cut...`
+
+**Location:** /inc/template-tags.php
 
 ## Post Image
 `_s_get_post_image`
@@ -197,6 +205,7 @@ The template tag takes a parameter for the desired image size.
 Usage: `<?php echo _s_get_post_image( 'thumbnail' ); ?>`
 
 Output: `<img src="http://wdunderscores.dev/wp-content/themes/wd_s/assets/images/placeholder.png" class="attachment-thumbnail wp-post-image" alt="Sticky">`
+
 
 ## Return Post Image URI
 `_s_get_post_image_uri`
@@ -212,18 +221,22 @@ Output: `http://wdunderscores.dev/wp-content/themes/wd_s/assets/images/placehold
 
 Get an attachment ID from it's URL.
 
-Usage: `<?php echo _s_get_attachment_id_from_url( 'http://wdunderscores.dev/wp-content/uploads/2013/03/man-of-steel.jpg' ); ?>`
+**Usage:** `<?php echo _s_get_attachment_id_from_url( 'http://wdunderscores.dev/wp-content/uploads/2013/03/man-of-steel.jpg' ); ?>`
 
-Output: `1040`
+**Output:** `1040`
 
-## Get Copyright Text
-`_s_get_copyright_text`
+**Location:** /inc/extras.php
 
-Get the copyright text saved in the Customizer. If no text is saved in the customizer, nothing displays on the front-end.
+## Display Copyright Text
+`_s_display_copyright_text`
 
-Usage: `<?php echo _s_get_copyright_text(); ?>`
+Echo the copyright text saved in the Customizer.
 
-Output: `<span class="copyright-text">This is some <strong>very important</strong> copyright text and it contains <a href="http://www.webdevstudios.com" title="a link to another site">a link!</a></span>`
+**Usage:** `<?php _s_display_copyright_text(); ?>`
+
+**Output:** `<span class="copyright-text">This is some <strong>very important</strong> copyright text and it contains <a href="http://www.webdevstudios.com" title="a link to another site">a link!</a></span>`
+
+**Location:** /inc/template-tags.php
 
 ## Return Social Share Icons
 `_s_get_social_share`
@@ -278,14 +291,14 @@ Output:
 </nav>
 ```
 
-## Get Social Links (via Customizer)
-`_s_get_social_network_links`
+## Display Social Links (via Customizer)
+`_s_display_social_network_links`
 
-Retrieve the social links saved in the [customizer](https://github.com/WebDevStudios/wd_s/wiki/Customizer).
+Display the social links saved in the [customizer](https://github.com/WebDevStudios/wd_s/wiki/Customizer).
 
-Usage: `<?php echo _s_get_social_network_links(); ?>`
+**Usage:** `<?php _s_display_social_network_links(); ?>`
 
-Output:
+**Output:**
 ```
 <ul class="social-icons">
 	<li class="social-icon facebook">
@@ -320,3 +333,4 @@ Output:
 	</li><!-- .social-icon -->
 </ul>
 ```
+**Location:** /inc/template-tags.php
