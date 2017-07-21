@@ -68,7 +68,7 @@ Flush out the transients used in _s_categorized_blog.
 
 Displays SVG markup for a supplied set of arguments.
 
-Usage:
+**Usage:**
 ```
 <?php
 _s_display_svg( array(
@@ -80,7 +80,7 @@ _s_display_svg( array(
 ?>
 ```
 
-Output:
+**Output:**
 ```
 <svg class="icon icon-facebook-square" aria-hidden="true">
 	<title>Facebook square icon</title>
@@ -170,16 +170,17 @@ echo _s_get_the_excerpt( array(
 **Location:** /inc/template-tags.php
 
 ## Post Image
-`_s_get_post_image`
+`_s_display_post_image`
 
-Get an image, no matter what. If no featured image is set, a fallback image will be used in its place.
+Display an image, no matter what. If no featured image is set, a fallback image will be used in its place.
 
 The template tag takes a parameter for the desired image size.
 
-Usage: `<?php echo _s_get_post_image( 'thumbnail' ); ?>`
+**Usage:** `<?php echo _s_display_post_image( 'thumbnail' ); ?>`
 
-Output: `<img src="http://wdunderscores.dev/wp-content/themes/wd_s/assets/images/placeholder.png" class="attachment-thumbnail wp-post-image" alt="Sticky">`
+**Output:** `<img src="http://wdunderscores.dev/wp-content/themes/wd_s/assets/images/placeholder.png" class="attachment-thumbnail wp-post-image" alt="Sticky">`
 
+**Location:** /inc/template-tags.php
 
 ## Return Post Image URI
 `_s_get_post_image_uri`
