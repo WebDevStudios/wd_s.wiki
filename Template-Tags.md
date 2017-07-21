@@ -68,7 +68,7 @@ Flush out the transients used in _s_categorized_blog.
 
 Return SVG markup for a supplied set of arguments. Can be echoed or stored as a variable.
 
-Usage:
+**Usage:**
 ```
 <?php
 $icon = _s_get_svg( array(
@@ -82,7 +82,7 @@ echo $icon;
 ?>
 ```
 
-Output:
+**Output:**
 ```
 <svg class="icon icon-facebook-square" aria-hidden="true">
 	<title>Facebook square icon</title>
