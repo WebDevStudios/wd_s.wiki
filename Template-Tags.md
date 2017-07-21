@@ -15,6 +15,7 @@ Output:
 
 <span class="byline"> by <span class="author vcard"><a class="url fn n" href="http://wdunderscores.dev/author/webdevstudios/">WebDevStudios</a></span></span>
 ```
+**Location:** /inc/template-tags.php
 
 ## Entry Footer
 `_s_entry_footer`
@@ -29,6 +30,7 @@ Output:
 <span class="comments-link"><a href="http://wdunderscores.dev/2013/01/07/sticky/#respond">Leave a comment</a></span>
 <span class="edit-link"><a class="post-edit-link" href="http://wdunderscores.dev/wp-admin/post.php?post=1241&amp;action=edit">Edit <span class="screen-reader-text">"Sticky"</span></a></span>
 ```
+**Location:** /inc/template-tags.php
 
 ## Is Blog Categorized?
 `_s_categorized_blog`
@@ -47,6 +49,8 @@ if ( _s_categorized_blog() ) {
 ```
 
 Output: There is no output; this template tag returns `true` or `false` depending on the number of categories present on a site.
+
+**Location:** /inc/extras.php
 
 ## Flush Categorized Blog Transient
 `_s_category_transient_flusher`
