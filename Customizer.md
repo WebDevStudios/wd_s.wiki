@@ -10,6 +10,10 @@ The following sections are built-in from WordPress:
 * nav - Navigation
 * static_front_page - Static Front Page
 
+## Header and Footer Scripts
+
+No need to install a plugin to deal with Google Analytics or other third-party scripts. Just drop them into the customizer.
+
 ## Social Links
 
 wd_s currently offers Facebook, Google+, Instagram, LinkedIn, and Twitter. Enter associated URLs here, leave blank if not applicable or desired to appear.
