@@ -213,38 +213,6 @@ Echo the copyright text saved in the Customizer.
 
 **Location:** /inc/template-tags.php
 
-## Return Social Share Icons
-`_s_get_social_share`
-
-Build social sharing icons. These links enable a user to share a particular post or page.
-
-Usage: `<?php echo _s_get_social_share(); ?>`
-
-Output:
-```
-<div class="social-share">
-	<h5 class="social-share-title">Share This</h5>
-	<ul class="social-icons menu menu-horizontal">
-		<li class="social-icon">
-			<a href="https://twitter.com/share?text=Sticky&amp;url=http%3A%2F%2Fwdunderscores.dev%2F2013%2F01%2F07%2Fsticky%2F" onclick="window.open(this.href, 'targetWindow', 'toolbar=no, location=no, status=no, menubar=no, scrollbars=yes, resizable=yes, top=150, left=0, width=600, height=300' ); return false;">
-				<svg class="icon icon-twitter-square" aria-hidden="true"><title>Twitter</title><desc>Share on Twitter</desc><use xlink:href="#icon-twitter-square"></use></svg>					<span class="screen-reader-text">Share on Twitter</span>
-			</a>
-		</li>
-		<li class="social-icon">
-			<a href="https://www.facebook.com/sharer/sharer.php?u=http%3A%2F%2Fwdunderscores.dev%2F2013%2F01%2F07%2Fsticky%2F" onclick="window.open(this.href, 'targetWindow', 'toolbar=no, location=no, status=no, menubar=no, scrollbars=yes, resizable=yes, top=150, left=0, width=600, height=300' ); return false;">
-				<svg class="icon icon-facebook-square" aria-hidden="true"><title>Facebook</title><desc>Share on Facebook</desc><use xlink:href="#icon-facebook-square"></use></svg>					<span class="screen-reader-text">Share on Facebook</span>
-			</a>
-		</li>
-		<li class="social-icon">
-			<a href="https://www.linkedin.com/shareArticle?title=Sticky&amp;url=http%3A%2F%2Fwdunderscores.dev%2F2013%2F01%2F07%2Fsticky%2F" onclick="window.open(this.href, 'targetWindow', 'toolbar=no, location=no, status=no, menubar=no, scrollbars=yes, resizable=yes, top=150, left=0, width=475, height=505' ); return false;">
-				<svg class="icon icon-linkedin-square" aria-hidden="true"><title>LinkedIn</title><desc>Share on LinkedIn</desc><use xlink:href="#icon-linkedin-square"></use></svg>					<span class="screen-reader-text">Share on LinkedIn</span>
-			</a>
-		</li>
-	</ul>
-</div>
-```
-
-
 ## Display Social Links (via Customizer)
 `_s_display_social_network_links`
 
@@ -287,4 +255,5 @@ Display the social links saved in the [customizer](https://github.com/WebDevStud
 	</li><!-- .social-icon -->
 </ul>
 ```
+
 **Location:** /inc/template-tags.php
