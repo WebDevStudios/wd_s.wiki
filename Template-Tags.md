@@ -7,9 +7,9 @@ wd_s offers a handful of template tags for your use right out of the box in orde
 
 Prints HTML with meta information for the current post-date/time and author.
 
-Usage: `<?php _s_posted_on(); ?>`
+**Usage:** `<?php _s_posted_on(); ?>`
 
-Output:
+**Output:**
 ```
 <span class="posted-on">Posted on <a href="http://wdunderscores.dev/2013/01/07/sticky/" rel="bookmark"><time class="entry-date published updated" datetime="2013-01-07T07:07:21+00:00">January 7, 2013</time></a></span>
 
@@ -22,9 +22,9 @@ Output:
 
 Prints HTML with meta information for the categories, tags and comments.
 
-Usage: `<?php _s_entry_footer(); ?>`
+**Usage:** `<?php _s_entry_footer(); ?>`
 
-Output:
+**Output:**
 ```
 <span class="cat-links">Posted in <a href="http://wdunderscores.dev/category/sticky/" rel="category tag">Sticky</a></span>
 <span class="comments-link"><a href="http://wdunderscores.dev/2013/01/07/sticky/#respond">Leave a comment</a></span>
@@ -37,7 +37,7 @@ Output:
 
 Returns true if a blog has more than 1 category.
 
-Usage:
+**Usage:**
 ```
 <?php
 if ( _s_categorized_blog() ) {
@@ -48,7 +48,7 @@ if ( _s_categorized_blog() ) {
 ?>
 ```
 
-Output: There is no output; this template tag returns `true` or `false` depending on the number of categories present on a site.
+**Output:** There is no output; this template tag returns `true` or `false` depending on the number of categories present on a site.
 
 **Location:** /inc/extras.php
 
@@ -57,9 +57,11 @@ Output: There is no output; this template tag returns `true` or `false` dependin
 
 Flush out the transients used in _s_categorized_blog.
 
-Usage: `<?php add_action( 'save_post', '_s_category_transient_flusher' ); ?>`
+**Usage:** `<?php add_action( 'save_post', '_s_category_transient_flusher' ); ?>`
 
-Output: No output. By hooking into `save_post`, we are assured that the transient is flushed each time a post is saved.
+**Output:** No output. By hooking into `save_post`, we are assured that the transient is flushed each time a post is saved.
+
+**Location:** /inc/hooks.php
 
 ## Return SVG Image
 `_s_get_svg`
