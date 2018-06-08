@@ -1,0 +1,78 @@
+If you have the latest version of [Advanced Custom Fields Pro](https://www.advancedcustomfields.com/pro/), then you can take advantage of our ACF Content Blocks system. Content blocks are great way to manage visually manage blocks of content throughout your website. 
+
+## Available Blocks
+
+* [Hero](#hero)
+* [Carousel](#carousel)
+* [Call To Action](#call-to-action)
+* [Generic Content](#generic-content)
+* [Two Column](#two-column)
+* [Related Posts](#related-posts)
+* [Recent Posts](#recent-posts)
+
+## Block Features
+
+Each ACF Content Block supports the following:
+
+* Background media (color, image, or mp4/webm video)
+* Font color
+* Scheduling 
+* Animation (via Animate.css)
+* Custom CSS classes
+* Drag-n-Drop sorting
+
+### Background Options
+
+A quick screenshot of background options, which come standard with every content block.
+
+![screenshot](https://dl.dropbox.com/s/uvqa00e2scbjpe3/Screenshot%202018-06-08%2013.32.00.png?dl=0)
+
+### Other Options
+
+A quick screenshot of other options, which also come standard.
+
+![screenshot](https://dl.dropbox.com/s/tgshuroevp3bte8/Screenshot%202018-06-08%2013.32.49.png?dl=0)
+
+## Block Details
+
+### Hero
+
+The Hero Block displays a big image, video, or color background; along with Title, Text, and a Button.
+
+![screenshot](https://dl.dropbox.com/s/xitgoepniuljwlc/Screenshot%202018-06-08%2013.27.29.png?dl=0)
+
+### Carousel
+
+The Carousel Block can do everything the Hero can, plus you can create up to 12 slides in a carousel. 
+
+![screenshot](https://dl.dropbox.com/s/37mezvcup361n1t/acf-content-block-carousel.gif?dl=0)
+
+### Call To Action
+
+The Call To Action Block can also do everything the Hero can, except it's shorter and is intended to be placed near the footer. You could also integrate this with MailChimp or Aweber codes.
+
+![screenshot](https://dl.dropbox.com/s/3bkk8rq0vkgxexf/Screenshot%202018-06-08%2013.42.16.png?dl=0)
+
+### Generic Content
+
+The Generic Content Block is an exact replica of the standard WordPress post editor screen. It contains the TinyMCE WYSIWYG editor, plus support for media buttons, shortcodes, and oEmbeds.
+
+![screenshot](https://dl.dropbox.com/s/m9ugs9zgamrcja3/Screenshot%202018-06-08%2013.45.47.png?dl=0)
+
+### Two-Column
+
+The Two-Column Block allows you to create three different combinations of layouts. Media + Text. Text + Media. Or Text + Text via a WYSIWYG editor and media upload field.
+
+![screenshot](https://dl.dropbox.com/s/l8qbha813kfhhdr/Screenshot%202018-06-08%2013.52.11.png?dl=0)
+
+### Related Posts
+
+The Related Posts block allows you to hand curated posts, pages, post types, or taxonomies... and display them in a 3-column grid.
+
+![screenshot](https://dl.dropbox.com/s/5o1nzfptd53m3oj/Screenshot%202018-06-08%2013.58.56.png?dl=0)
+
+### Recent Posts
+
+The Recent Posts Block will automatically display recent posts, in a grid format, in descending order, from any post, post type, or taxonomy.
+
+![screenshot](https://dl.dropbox.com/s/rimoi5sjjquvjv5/Screenshot%202018-06-08%2014.00.08.png?dl=0)
