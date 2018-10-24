@@ -229,12 +229,6 @@ Display the social links saved in the [customizer](https://github.com/WebDevStud
 			<span class="screen-reader-text">Link to Facebook</span>
 		</a>
 	</li><!-- .social-icon -->
-	<li class="social-icon googleplus">
-		<a href="https://plus.google.com/105579373371978156818">
-			<svg class="icon icon-googleplus-square" aria-hidden="true"><title>Link to Googleplus</title><use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-googleplus-square"></use></svg>
-		<span class="screen-reader-text">Link to Googleplus</span>
-		</a>
-	</li><!-- .social-icon -->
 	<li class="social-icon instagram">
 		<a href="http://www.instagram.com/name-here">
 			<svg class="icon icon-instagram-square" aria-hidden="true"><title>Link to Instagram</title><use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-instagram-square"></use></svg>							
