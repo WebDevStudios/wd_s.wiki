@@ -16,7 +16,7 @@ No need to install a plugin to deal with Google Analytics or other third-party s
 
 ## Social Links
 
-wd_s currently offers Facebook, Google+, Instagram, LinkedIn, and Twitter. Enter associated URLs here, leave blank if not applicable or desired to appear.
+wd_s currently offers Facebook, Instagram, LinkedIn, and Twitter. Enter associated URLs here, leave blank if not applicable or desired to appear.
 
 This is utilized with `_s_get_social_network_links()` within the [template tags](https://github.com/WebDevStudios/wd_s/wiki/Template-Tags) file.
 
