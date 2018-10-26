@@ -37,6 +37,10 @@ The color picker provides access to a specific set of brand colors, defined [her
 
 ![screenshot 2018-10-05](https://dl.dropbox.com/s/ppip5ucbkszuhcq/Screenshot%202018-10-05%2014.28.58.jpg?dl=0)
 
+The animation dropdown provides a list of [animate.css](https://daneden.github.io/animate.css/) options to animate the selected block on load.
+
+The Start and End dates allow you to schedule a block to show or to remove, as needed. Driven by the [_s_has_block_expired()](https://github.com/WebDevStudios/wd_s/blob/master/inc/acf.php#L181) function.
+
 ## Block Details
 
 ### Hero
