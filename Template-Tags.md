@@ -32,26 +32,6 @@ Prints HTML with meta information for the categories, tags and comments.
 ```
 **Location:** /inc/template-tags.php
 
-## Is Blog Categorized?
-`_s_categorized_blog`
-
-Returns true if a blog has more than 1 category.
-
-**Usage:**
-```
-<?php
-if ( _s_categorized_blog() ) {
-	// There are several categories
-} else {
-	// There is only one category
-}
-?>
-```
-
-**Output:** There is no output; this template tag returns `true` or `false` depending on the number of categories present on a site.
-
-**Location:** /inc/extras.php
-
 ## Display SVG Image
 `_s_display_svg`
 
@@ -141,17 +121,6 @@ Return an image URI, no matter what. If no featured image is set, a fallback ima
 Usage: `<?php echo _s_get_post_image_uri( 'thumbnail' ); ?>`
 
 Output: `http://wdunderscores.dev/wp-content/themes/wd_s/assets/images/placeholder.png`
-
-## Get Attachment ID
-`_s_get_attachment_id_from_url`
-
-Get an attachment ID from it's URL.
-
-**Usage:** `<?php echo _s_get_attachment_id_from_url( 'http://wdunderscores.dev/wp-content/uploads/2013/03/man-of-steel.jpg' ); ?>`
-
-**Output:** `1040`
-
-**Location:** /inc/extras.php
 
 ## Display Copyright Text
 `_s_display_copyright_text`
