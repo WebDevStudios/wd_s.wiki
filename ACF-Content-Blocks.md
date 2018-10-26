@@ -79,10 +79,10 @@ The Two-Column Block allows you to create three different combinations of layout
 
 The Related Posts block allows you to hand curated posts, pages, post types, or taxonomies... and display them in a 3-column grid.
 
-![screenshot](https://dl.dropbox.com/s/5o1nzfptd53m3oj/Screenshot%202018-06-08%2013.58.56.png?dl=0)
+![screenshot 2018-10-26 09 50 10](https://user-images.githubusercontent.com/5230729/47577599-8b011280-d904-11e8-96c4-85ec898410f2.jpg)
 
 ### Recent Posts
 
 The Recent Posts Block will automatically display recent posts, in a grid format, in descending order, from any post, post type, or taxonomy.
 
-![screenshot](https://dl.dropbox.com/s/rimoi5sjjquvjv5/Screenshot%202018-06-08%2014.00.08.png?dl=0)
+![screenshot 2018-10-26 09 49 50](https://user-images.githubusercontent.com/5230729/47577592-889eb880-d904-11e8-970c-08a30acef259.jpg)
