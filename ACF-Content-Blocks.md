@@ -31,7 +31,7 @@ A quick screenshot of background options, which come standard with every content
 
 A quick screenshot of other options, which also come standard.
 
-![screenshot](https://dl.dropbox.com/s/tgshuroevp3bte8/Screenshot%202018-06-08%2013.32.49.png?dl=0)
+![screenshot 2018-10-26 09 22 38](https://user-images.githubusercontent.com/5230729/47576043-c1d52980-d900-11e8-9a9e-c65f61d9dc8d.jpg)
 
 ## Block Details
 
