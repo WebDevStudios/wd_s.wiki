@@ -9,8 +9,8 @@ Thanks to [@kellenmace](https://github.com/kellenmace) for vetting these functio
 ## Files
 The main file holds all of the actual functionality with a `require` in our main `functions.php` file to call the file.
 
-**Location:**
-functions.php
+**Location:**  
+functions.php  
 /inc/acf-search.php
 
 ## Join Tables
