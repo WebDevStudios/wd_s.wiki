@@ -1,4 +1,4 @@
-Not a hook or a filter? Not a template tag that used to output directly in a template or template part? Then you've come to the right place! Our `/inc/extras.php` file provides functions that act independently of the theme templates.
+Not a hook or a filter? Not a template tag used to output something directly in a template or template part? Then you've come to the right place! Our `/inc/extras.php` file provides functions that act independently of the theme templates.
 
 ## Is Blog Categorized?
 `_s_categorized_blog`
