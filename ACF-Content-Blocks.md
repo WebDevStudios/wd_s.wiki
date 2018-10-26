@@ -46,7 +46,7 @@ The Hero Block displays a big image, video, or color background; along with Titl
 The Carousel Block can do everything the Hero can, plus you can create up to 12 slides in a carousel. 
 
 <p align="center">
-  <img src="https://dl.dropbox.com/s/37mezvcup361n1t/acf-content-block-carousel.gif?dl=0" alt="carousel">
+  <img width="100" src="https://dl.dropbox.com/s/37mezvcup361n1t/acf-content-block-carousel.gif?dl=0" alt="carousel">
 </p>
 
 ### Call To Action
