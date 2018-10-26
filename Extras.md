@@ -102,3 +102,5 @@ function _s_get_theme_colors() {
 ```
 
 **Output:** Visual output can be seen in [ACF Content Blocks Documentation](https://github.com/WebDevStudios/wd_s/wiki/ACF-Content-Blocks#other-options).
+
+**Location:** /inc/extras.php
