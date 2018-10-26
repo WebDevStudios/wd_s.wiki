@@ -33,7 +33,7 @@ A quick screenshot of other options, which also come standard.
 
 ![screenshot 2018-10-26 09 22 38](https://user-images.githubusercontent.com/5230729/47576043-c1d52980-d900-11e8-9a9e-c65f61d9dc8d.jpg)
 
-The color picker provides access to a specific set of brand colors, defined [here](https://github.com/WebDevStudios/wd_s/blob/master/inc/extras.php#L273) and [here](https://github.com/WebDevStudios/wd_s/blob/master/inc/acf.php#L346).
+The color picker provides access to a specific set of brand colors, defined in [extras.php](https://github.com/WebDevStudios/wd_s/blob/master/inc/extras.php#L273) and in [acf.php](https://github.com/WebDevStudios/wd_s/blob/master/inc/acf.php#L346) inside the `inc` directory.
 
 ![screenshot 2018-10-05](https://dl.dropbox.com/s/ppip5ucbkszuhcq/Screenshot%202018-10-05%2014.28.58.jpg?dl=0)
 
