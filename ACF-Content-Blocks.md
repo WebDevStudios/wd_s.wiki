@@ -43,6 +43,8 @@ The animation dropdown provides a list of [animate.css](https://daneden.github.i
 
 The Start and End dates allow you to schedule a block to show or to remove, as needed. Driven by the [_s_has_block_expired()](https://github.com/WebDevStudios/wd_s/blob/master/inc/acf.php#L181) function.
 
+![](https://dl.dropbox.com/s/4yn2s7pki8q83qt/Screenshot%202018-10-26%2011.01.57.jpg?dl=0)
+
 ## Block Details
 
 ### Hero
