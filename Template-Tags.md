@@ -251,3 +251,25 @@ Display the social links saved in the [customizer](https://github.com/WebDevStud
 ```
 
 **Location:** /inc/template-tags.php
+
+## Display Numeric Pagination
+`_s_display_numeric_pagination`
+
+Display numeric pagination on archive pages rather than the Previous/Next Posts links. This utilizes the core `paginate_links` [function](https://codex.wordpress.org/Function_Reference/paginate_links)
+
+The template tag accepts an array of arguments to customize the markup and functionality of the links based on the Codex link above.
+
+**Usage:** `<?php _s_display_numeric_pagination( $array ); ?>`
+
+**Output:**
+```
+<nav class="pagination-container">
+    <span aria-current="page" class="page-numbers current">1</span>
+    <a class="page-numbers" href="https://wdunderscores.test/blog/page/2/">2</a>
+    <a class="page-numbers" href="https://wdunderscores.test/blog/page/3/">3</a>
+    <a class="page-numbers" href="https://wdunderscores.test/blog/page/4/">4</a>
+    <a class="next page-numbers" href="https://wdunderscores.test/blog/page/2/">»</a>
+</nav>
+```
+
+**Location:** /inc/template-tags.php
