@@ -6,7 +6,7 @@ Not a hook or a filter? Not a template tag used to output something directly in 
 Returns true if a blog has more than 1 category.
 
 **Usage:**
-```
+``` php
 <?php
 if ( _s_categorized_blog() ) {
 	// There are several categories
@@ -37,7 +37,7 @@ Get an attachment ID from its URL.
 Returns a photo from [Unsplash.com](Unsplash.com) wrapped in an `<img>` that can be used in a theme.
 
 **Usage:**
-```
+``` php
 <?php
 $args = array(
     'width'    => 400,
@@ -59,14 +59,14 @@ echo _s_get_placeholder_unsplash( $args );
 Shortcode to display copyright year.
 
 **Usage:**
-```
+``` php
 [_s_copyright_year]
 [_s_copyright_year starting_year="2010" separator=" – "]
 [_s_copyright_year starting_year="2015" separator=" / "]
 ```
 
 **Output:**
-```
+``` php
 2018
 2010 – 2018
 2015 / 2018
@@ -80,7 +80,7 @@ Shortcode to display copyright year.
 Get the theme colors for this project. Set these first in the Sass partial then migrate them over here.
 
 **Usage:**
-```
+``` php
 <?php
 function _s_get_theme_colors() {
 	return array(
