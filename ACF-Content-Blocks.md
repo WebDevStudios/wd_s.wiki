@@ -27,6 +27,12 @@ A quick screenshot of background options, which come standard with every content
 
 ![screenshot](https://dl.dropbox.com/s/uvqa00e2scbjpe3/Screenshot%202018-06-08%2013.32.00.png?dl=0)
 
+As backgrounds are set helper classes are added for each module:
+- `has-background` is added when a color, image, or video is in place.
+- `color-as-background` is added with a color selection.
+- `video-as-background` is added when a video is selected.
+- `image-as-background` is added with an image selection.
+
 ### Other Options
 
 A quick screenshot of other options, which also come standard.
@@ -44,6 +50,9 @@ The animation dropdown provides a list of [animate.css](https://daneden.github.i
 The Start and End dates allow you to schedule a block to show or to remove, as needed. Driven by the [_s_has_block_expired()](https://github.com/WebDevStudios/wd_s/blob/master/inc/acf.php#L181) function.
 
 ![](https://dl.dropbox.com/s/4yn2s7pki8q83qt/Screenshot%202018-10-26%2011.01.57.jpg?dl=0)
+
+### Custom ID
+By default, with no custom ID set, the ID will be set as the name of the block and the number of its position on the page. So if we're looking at the 4th block on a page and it's a Generic Content block, its default ID would be `generic-content-4`.
 
 ## Block Details
 
