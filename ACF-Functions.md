@@ -84,6 +84,25 @@ Return flexible content field value by type.
 **Output**
 `string` Output would be a background type, aka color, video, image, or none.
 
+## Adds CSS To Head
+`_s_flexible_content_layout_title_acf_admin_head`
+
+Set Admin Styles for Flexible Content Layout Image/Title in `_s_acf_flexible_content_layout_title()`.
+
+**Usage**
+`add_action( 'acf/input/admin_head', '_s_flexible_content_layout_title_acf_admin_head' );`
+
+See [ACF Documentation](https://www.advancedcustomfields.com/resources/acf_load_field/) for additional info.
+
+## Add Color Thumbnails to Color Picker
+`_s_acf_load_color_picker_field_choices`
+
+Load colors dynamically into select field from _s_get_theme_colors().
+
+See [ACF Documentation](https://www.advancedcustomfields.com/resources/acf-input-admin_head/) for additional info.
+
+![screenshot 2018-10-05](https://dl.dropbox.com/s/ppip5ucbkszuhcq/Screenshot%202018-10-05%2014.28.58.jpg?dl=0)
+
 ## Set ACF Color Picker Colors
 `_s_get_theme_colors`
 
