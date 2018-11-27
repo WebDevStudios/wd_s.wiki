@@ -17,7 +17,7 @@ Flush out the transients used in _s_categorized_blog.
 Customize "Read More" string on <!-- more --> with the_content();
 
 **Usage:**
-```
+``` php
 <?php
 function _s_content_more_link() {
 	return ' <a class="more-link" href="' . get_permalink() . '">' . esc_html__( 'Read More', '_s' ) . '...</a>';
@@ -36,7 +36,7 @@ add_filter( 'the_content_more_link', '_s_content_more_link' );
 Customize the [...] on `the_excerpt()`
 
 **Usage:**
-```
+``` php
 <?php
 function _s_excerpt_more( $more ) {
 	return sprintf( ' <a class="more-link" href="%1$s">%2$s</a>', get_permalink( get_the_ID() ), esc_html__( 'Read more...', '_s' ) );
@@ -66,7 +66,7 @@ If Yoast isn't active, we build our meta tags based on a set of conditions as we
 * Media pages
 
 **Usage:**
-```
+``` php
 <?php
 function _s_add_og_tags() {
 
@@ -201,7 +201,7 @@ add_action( 'wp_head', '_s_add_og_tags' );
 ```
 
 **Output:**
-```
+``` html
 <meta property="og:title" content="Featured Image (Vertical) - wd_s" />
 <meta property="og:description" content="This post should display a featured image, if the theme supports it. Non-square images can provide some unique styling issues. This post tests a vertical featured image." />
 <meta property="og:url" content="https://wdunderscores.test/2013/03/15/featured-image-vertical/" />
