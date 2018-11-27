@@ -12,6 +12,8 @@ The following sections are built-in from WordPress:
 
 ## Header and Footer Scripts
 
+Additional information in the [Hooks](https://github.com/WebDevStudios/wd_s/wiki/Hooks) documentation.
+
 No need to install a plugin to deal with Google Analytics or other third-party scripts. Just drop them into the customizer.
 
 ## Social Links
