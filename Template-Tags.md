@@ -10,7 +10,7 @@ Prints HTML with meta information for the current post-date/time and author.
 **Usage:** `<?php _s_posted_on(); ?>`
 
 **Output:**
-```
+``` html
 <span class="posted-on">Posted on <a href="http://wdunderscores.dev/2013/01/07/sticky/" rel="bookmark"><time class="entry-date published updated" datetime="2013-01-07T07:07:21+00:00">January 7, 2013</time></a></span>
 
 <span class="byline"> by <span class="author vcard"><a class="url fn n" href="http://wdunderscores.dev/author/webdevstudios/">WebDevStudios</a></span></span>
@@ -25,7 +25,7 @@ Prints HTML with meta information for the categories, tags and comments.
 **Usage:** `<?php _s_entry_footer(); ?>`
 
 **Output:**
-```
+``` html
 <span class="cat-links">Posted in <a href="http://wdunderscores.dev/category/sticky/" rel="category tag">Sticky</a></span>
 <span class="comments-link"><a href="http://wdunderscores.dev/2013/01/07/sticky/#respond">Leave a comment</a></span>
 <span class="edit-link"><a class="post-edit-link" href="http://wdunderscores.dev/wp-admin/post.php?post=1241&amp;action=edit">Edit <span class="screen-reader-text">"Sticky"</span></a></span>
@@ -38,7 +38,7 @@ Prints HTML with meta information for the categories, tags and comments.
 Displays SVG markup for a supplied set of arguments.
 
 **Usage:**
-```
+``` php
 <?php
 _s_display_svg( array(
 		'icon'  => 'facebook-square',
@@ -50,7 +50,7 @@ _s_display_svg( array(
 ```
 
 **Output:**
-```
+``` html
 <svg class="icon icon-facebook-square" aria-hidden="true">
 	<title>Facebook square icon</title>
 	<desc>A rounded square version of the Facebook logo</desc>
@@ -66,7 +66,7 @@ _s_display_svg( array(
 Trim the title length. If the title length is trimmed, append the `more` value to the end of the title.
 
 **Usage:**
-```
+``` php
 <?php
 echo _s_get_the_title( array(
 		'length' => 10,
@@ -86,7 +86,7 @@ echo _s_get_the_title( array(
 Limit the excerpt length.
 
 **Usage:**
-```
+``` php
 <?php
 echo _s_get_the_excerpt( array(
 		'length' => 10,
@@ -141,7 +141,7 @@ Display the social links saved in the [customizer](https://github.com/WebDevStud
 **Usage:** `<?php _s_display_social_network_links(); ?>`
 
 **Output:**
-```
+``` html
 <ul class="social-icons">
 	<li class="social-icon facebook">
 		<a href="https://www.facebook.com/webdevstudios">
@@ -182,7 +182,7 @@ The template tag accepts an array of arguments to customize the markup and funct
 **Usage:** `<?php _s_display_numeric_pagination( $array ); ?>`
 
 **Output:**
-```
+``` html
 <nav class="pagination-container">
     <span aria-current="page" class="page-numbers current">1</span>
     <a class="page-numbers" href="https://wdunderscores.test/blog/page/2/">2</a>
@@ -217,7 +217,7 @@ The menu will not display unless a primary or mobile menu is set in the admin. I
 **Usage:** `<?php _s_display_mobile_menu(); ?>`
 
 **Output:**
-```
+``` html
 <div class="off-canvas-screen"></div>
 <nav class="off-canvas-container" aria-hidden="true">
 	<button type="button" class="off-canvas-close" aria-label="<?php esc_html_e( 'Close Menu', '_s' ); ?>">
