@@ -1,5 +1,89 @@
 # ACF Functions
 
+## Display Content Blocks
+`_s_display_content_blocks()`
+
+Displays the [flexible content](https://www.advancedcustomfields.com/resources/flexible-content/) blocks. Call, currently, within the [template-acf.php](https://github.com/WebDevStudios/wd_s/blob/master/template-acf.php#L21) template.
+
+**Usage:**
+``` php
+_s_display_content_blocks();
+```
+
+**Output:** Visual output can be seen in [ACF Content Blocks Documentation](https://github.com/WebDevStudios/wd_s/wiki/ACF-Content-Blocks#other-options).
+
+## Display Block Options
+`_s_display_block_options`
+
+Gets block options for the flexible content output above. Handles wrapping div, classname, css attributes, and custom id and animation.
+
+**Usage:**
+``` php
+// Start a <container> with possible block options.
+_s_display_block_options(
+	array(
+		'container' => 'section', // Any HTML5 container: section, div, etc...
+		'class'     => 'content-block', // Container class.
+	)
+);
+```
+
+**Output:**
+``` html
+<section class="content-block">
+    /** Flexible Content Block Markup Here **?
+</section>
+```
+
+Visual output can be seen in [ACF Content Blocks Documentation](https://github.com/WebDevStudios/wd_s/wiki/ACF-Content-Blocks#other-options).
+
+## Get Animation Class
+`_s_get_animation_class`
+
+Gets animation class from `other options` within flexible content.
+
+**Usage:** `_s_get_animation_class()`
+
+**Output:**
+Visual output can be seen in [ACF Content Blocks Documentation](https://github.com/WebDevStudios/wd_s/wiki/ACF-Content-Blocks#other-options).
+
+## Block Expiration Check
+`_s_has_block_expired`
+
+Adds ability to show/hide function based on start/end date field data.
+
+**Usage:**
+``` php
+_s_has_block_expired(
+    array(
+        'start_date' => $other_options['start_date'],
+        'end_date'   => $other_options['end_date'],
+    )
+) 
+```
+
+Where the start and end date are timestamps. Element or flexible content fields are displayed if today's date doesn't fall after the `start_date` or before the `end_date` or if those fields are empty.
+
+## Get Content Layout Title
+`_s_acf_flexible_content_layout_title`
+
+Update Layout Titles with Subfield Image and Text Fields. This filter adds the block's image/thumbnail to the flexible content field, a color block if a background color is selected, a video icon if a video is selected, else returns the block title.
+
+![screenshot 2018-03-23 10 28 46](https://user-images.githubusercontent.com/5230729/37841311-0dbc88a6-2e85-11e8-91ba-e96d303523dd.jpg)
+
+See [ACF Documentation](http://www.advancedcustomfields.com/resources/acf-fields-flexible_content-layout_title/) for additional options and for how this filter works.
+
+## Get Flexible Type
+`s_return_flexible_content_layout_value`
+
+Return flexible content field value by type.
+
+**Usage:**
+`_s_return_flexible_content_layout_value( $background_type );`
+
+**Output**
+`string` Output would be a background type, aka color, video, image, or none.
+
 ## Set ACF Color Picker Colors
 `_s_get_theme_colors`
 
