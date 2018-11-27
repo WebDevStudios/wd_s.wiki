@@ -50,11 +50,11 @@ cd /your-project/wordpress/wp-content/themes/your-theme
 2) Install theme dependencies (use either Yarn or NPM)
 
 Yarn
-```bash
+``` bash
 yarn install && bower install
 ```
 NPM
-```bash
+``` bash
 npm install && bower install
 ```
 ![Install and Gulp](https://dl.dropboxusercontent.com/s/cj1p6xjz51cpckq/wd_s-install.gif?dl=0)
