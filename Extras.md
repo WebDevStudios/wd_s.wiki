@@ -62,12 +62,14 @@ Shortcode to display copyright year.
 ```
 [_s_copyright_year]
 [_s_copyright_year starting_year="2010" separator=" – "]
+[_s_copyright_year starting_year="2015" separator=" / "]
 ```
 
 **Output:**
 ```
 2018
 2010 – 2018
+2015 / 2018
 ```
 
 **Location:** /inc/extras.php
