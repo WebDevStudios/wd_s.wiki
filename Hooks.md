@@ -1,5 +1,16 @@
 wd_s offers a handful of hooks and filters to tap into and customize WordPress functionality. Here is a list of what we include and how to use it in your theme.
 
+## Adds Body Classes
+`_s_body_classes`
+
+**Usage:**
+`add_filter( 'body_class', '_s_body_classes' );`
+
+**Output:**
+Adds class names to the `<body>` tag based on the location, template type, or browser type.
+
+**Location:** /inc/hooks.php
+
 ## Flush Categorized Blog Transient
 `_s_category_transient_flusher`
 
@@ -18,12 +29,10 @@ Customize "Read More" string on <!-- more --> with the_content();
 
 **Usage:**
 ``` php
-<?php
 function _s_content_more_link() {
 	return ' <a class="more-link" href="' . get_permalink() . '">' . esc_html__( 'Read More', '_s' ) . '...</a>';
 }
 add_filter( 'the_content_more_link', '_s_content_more_link' );
-?>
 ```
 
 **Output:** `<a class="more-link" href="http://wdunderscores.dev/2013/03/15/more-tag/">Read More…</a>`
@@ -37,17 +46,43 @@ Customize the [...] on `the_excerpt()`
 
 **Usage:**
 ``` php
-<?php
 function _s_excerpt_more( $more ) {
 	return sprintf( ' <a class="more-link" href="%1$s">%2$s</a>', get_permalink( get_the_ID() ), esc_html__( 'Read more...', '_s' ) );
 }
 add_filter( 'excerpt_more', '_s_excerpt_more' );
-?>
 ```
 
 **Output:** `<a class="more-link" href="http://wdunderscores.dev/2013/01/11/markup-and-formatting/">Read more…</a>`
 
 **Location:** /inc/hooks.php
+
+## Add SVG Support
+`s_custom_mime_types`
+
+Add custom mime types, set SVG support.
+
+**Usage:**
+``` php
+function _s_custom_mime_types( $mimes ) {
+	$mimes['svg']  = 'image/svg+xml';
+	$mimes['svgz'] = 'image/svg+xml';
+	return $mimes;
+}
+add_filter( 'upload_mimes', '_s_custom_mime_types' );
+```
+
+**Output:**
+No output, adds support for SVG uploads.
+
+## Get Header Scripts
+`_s_display_customizer_header_scripts`
+
+Get scripts from customizer field to output in the header. More info in the [Customizer Wiki](https://github.com/WebDevStudios/wd_s/wiki/Customizer).
+
+## Get Footer Scripts
+`_s_display_customizer_footer_scripts`
+
+Get scripts from customizer field to output in the footer. More info in the [Customizer Wiki](https://github.com/WebDevStudios/wd_s/wiki/Customizer).
 
 ## OG Meta Tags
 `_s_add_og_tags`
@@ -212,3 +247,14 @@ add_action( 'wp_head', '_s_add_og_tags' );
 ```
 
 **Location:** /inc/hooks.php
+
+## Remove Archive Title Defaults
+`_s_remove_archive_title_prefix`
+
+Removes or Adjusts the prefix on category archive page titles.
+
+**Usage:**
+add_filter( 'get_the_archive_title', '_s_remove_archive_title_prefix' );
+
+**Output:**
+Archive or Category title as archive name with no suffix.
