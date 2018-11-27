@@ -1,4 +1,4 @@
-#Default Template Tags
+# Default Template Tags
 
 wd_s offers a handful of template tags for your use right out of the box in order to take the legwork out of creating template tags to handle simple WordPress functionality. Here is a list of what we include and how to use it in your theme.
 
