@@ -193,3 +193,44 @@ The template tag accepts an array of arguments to customize the markup and funct
 ```
 
 **Location:** /inc/template-tags.php
+
+## Mobile Menu
+`_s_display_mobile_menu`
+
+This displays the mobile off-canvas menu. Called in the [footer.php](https://github.com/WebDevStudios/wd_s/blob/master/footer.php#L27) partial. It does not accept any external arguments and has a set of default menu arguments.
+
+**Defaults:**
+``` php
+$mobile_args = array(
+	'theme_location'  => $menu_location,
+	'container'       => 'div',
+	'container_class' => 'off-canvas-content',
+	'container_id'    => '',
+	'menu_id'         => 'site-mobile-menu',
+	'menu_class'      => 'mobile-menu',
+	'fallback_cb'     => false,
+);
+```
+
+The menu will not display unless a primary or mobile menu is set in the admin. If the primary is set, but not the mobile, it will display the primary navigation menu items. If the mobile menu is assigned, that will be displayed.
+
+**Usage:** `<?php _s_display_mobile_menu(); ?>`
+
+**Output:**
+```
+<div class="off-canvas-screen"></div>
+<nav class="off-canvas-container" aria-hidden="true">
+	<button type="button" class="off-canvas-close" aria-label="<?php esc_html_e( 'Close Menu', '_s' ); ?>">
+		<span class="close"></span>
+	</button>
+	<div class="off-canvas-content">
+		<ul id="site-mobile-menu" class="mobile-menu">
+			<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1"><a href="#">Menu Item</a></li>
+		</ul>
+	</div>
+</nav>
+```
+
+Styles are located in [_mobile-navigation.scss](https://github.com/WebDevStudios/wd_s/blob/master/assets/sass/modules/navigation/_mobile-navigation.scss).
+
+**Location:** /inc/template-tags.php
