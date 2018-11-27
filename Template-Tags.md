@@ -39,14 +39,12 @@ Displays SVG markup for a supplied set of arguments.
 
 **Usage:**
 ``` php
-<?php
 _s_display_svg( array(
 		'icon'  => 'facebook-square',
 		'title' => __( 'Facebook square icon', '_s' ),
 		'desc'  => __( 'A rounded square version of the Facebook logo', '_s' ),
 	)
 );
-?>
 ```
 
 **Output:**
@@ -59,6 +57,33 @@ _s_display_svg( array(
 ```
 
 **Location:** /inc/template-tags.php
+
+## Get SVG
+`_s_get_svg`
+
+Outputted by the `_s_display_svg` function and accepts the same args as above.
+
+**Usage:**
+``` php
+_s_get_svg( array(
+		'icon'  => 'facebook-square',
+		'title' => __( 'Facebook square icon', '_s' ),
+		'desc'  => __( 'A rounded square version of the Facebook logo', '_s' ),
+	)
+);
+```
+
+**Output**
+`Stringified svg`
+``` html
+<svg class="icon icon-facebook-square" aria-hidden="true">
+	<title>Facebook square icon</title>
+	<desc>A rounded square version of the Facebook logo</desc>
+	<use xlink:href="#icon-facebook-square"></use>
+</svg>
+```
+
+
 
 ## Return Trimmed Title
 `_s_get_the_title`
@@ -118,9 +143,21 @@ The template tag takes a parameter for the desired image size.
 
 Return an image URI, no matter what. If no featured image is set, a fallback image will be used in its place.
 
-Usage: `<?php echo _s_get_post_image_uri( 'thumbnail' ); ?>`
+**Usage:** `<?php echo _s_get_post_image_uri( 'thumbnail' ); ?>`
 
-Output: `http://wdunderscores.dev/wp-content/themes/wd_s/assets/images/placeholder.png`
+**Output:** `http://wdunderscores.dev/wp-content/themes/wd_s/assets/images/placeholder.png`
+
+## Get Attached Image Url
+`_s_get_attached_image_url`
+
+Get the URL of an image that's attached to the current post, else a placeholder image URL.
+
+Used by `_s_get_post_image_url` output.
+
+**Usage:**
+`<?php echo _s_get_attached_image_url( 'thumbnail' ); ?>`
+
+**Output:** `http://wdunderscores.dev/wp-content/themes/wd_s/assets/images/placeholder.png`
 
 ## Display Copyright Text
 `_s_display_copyright_text`
@@ -132,6 +169,13 @@ Echo the copyright text saved in the Customizer.
 **Output:** `<span class="copyright-text">This is some <strong>very important</strong> copyright text and it contains <a href="http://www.webdevstudios.com" title="a link to another site">a link!</a></span>`
 
 **Location:** /inc/template-tags.php
+
+## Form Social URLs
+`_s_get_twitter_share_url()`
+`_s_get_facebook_share_url()`
+`_s_get_linkedin_share_url()`
+
+Returns social links for use in `_s_display_social_network_links` below.
 
 ## Display Social Links (via Customizer)
 `_s_display_social_network_links`
@@ -171,6 +215,75 @@ Display the social links saved in the [customizer](https://github.com/WebDevStud
 ```
 
 **Location:** /inc/template-tags.php
+
+## Display Card
+`_s_display_card`
+
+Display a card.
+
+**Defaults:**
+``` php
+// Setup defaults.
+$defaults = array(
+	'title' => '',
+	'image' => '',
+	'text'  => '',
+	'url'   => '',
+	'class' => '',
+);
+```
+
+**Usage:**
+``` php
+_s_display_card( $args = array(
+	'title' => 'TITLE HERE',
+	'image' => 'https://picsum.photos/200/300',
+	'text'  => 'EXCERPT HERE',
+	'url'   => 'https://google.com',
+	'class' => 'classname',
+) );
+```
+
+**Output:**
+``` html
+<div class="cell card">
+    <a href="https://google.com" tabindex="-1"><img class="card-image" src="https://picsum.photos/200/300" alt="Hello world!  Hey, yeah, you world."></a>
+        <div class="card-section">
+            <h3 class="card-title"><a href="https://google.com">TITLE HERE</a></h3>
+
+            <p class="card-text">EXCERPT HERE...</p>
+        
+            <a class="button button-card" href="https://google.com">Read More</a>
+        
+        </div><!-- .card-section -->
+    </div>
+</div><!-- .card -->
+```
+
+## Display Customizer Header Button
+`_s_display_header_button`
+
+Display header button.
+
+**Usage:**
+`_s_display_header_button()`
+
+**Output:**
+``` html
+<div class="site-header-action">
+    <button type="button" class="cta-button" aria-expanded="false" aria-label="Search">
+        Search
+    </button>
+
+    <form method="get" class="search-form" action="https://wds.test/">
+        <label for="search-field"><span class="screen-reader-text">To search this site, enter a search term</span></label>
+        <input class="search-field" id="search-field" type="text" name="s" value="" aria-required="false" autocomplete="off" placeholder="Search">
+        <input type="submit" id="search-submit" class="button button-search" value="Submit">
+    </form>
+</div>
+```
+
+As used in [header.php](https://github.com/WebDevStudios/wd_s/blob/master/header.php#L49).
 
 ## Display Numeric Pagination
 `_s_display_numeric_pagination`
