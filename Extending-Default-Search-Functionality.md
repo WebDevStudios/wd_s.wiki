@@ -19,7 +19,7 @@ functions.php
 Join posts and postmeta tables.
 
 **Usage:**
-```
+``` php
 function _s_search_join( $join ) {
 	global $wpdb;
 
@@ -40,7 +40,7 @@ add_filter( 'posts_join', '_s_search_join' );
 Modify the search query with posts_where.
 
 **Usage:**
-```
+``` php
 function _s_search_where( $where ) {
 	global $pagenow, $wpdb;
 
@@ -65,7 +65,7 @@ add_filter( 'posts_where', '_s_search_where' );
 Prevent duplicates.
 
 **Usage:**
-```
+``` php
 function _s_search_distinct( $where ) {
 	global $wpdb;
 
