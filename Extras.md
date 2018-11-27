@@ -7,13 +7,11 @@ Returns true if a blog has more than 1 category.
 
 **Usage:**
 ``` php
-<?php
 if ( _s_categorized_blog() ) {
 	// There are several categories
 } else {
 	// There is only one category
 }
-?>
 ```
 
 **Output:** There is no output; this template tag returns `true` or `false` depending on the number of categories present on a site.
