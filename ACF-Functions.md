@@ -3,7 +3,7 @@
 ## Display Content Blocks
 `_s_display_content_blocks()`
 
-Displays the [flexible content](https://www.advancedcustomfields.com/resources/flexible-content/) blocks. Call, currently, within the [template-acf.php](https://github.com/WebDevStudios/wd_s/blob/master/template-acf.php#L21) template.
+Displays the [flexible content](https://www.advancedcustomfields.com/resources/flexible-content/) blocks. Called, currently, within the [template-acf.php](https://github.com/WebDevStudios/wd_s/blob/master/template-acf.php#L21) template.
 
 **Usage:**
 ``` php
@@ -31,7 +31,7 @@ _s_display_block_options(
 **Output:**
 ``` html
 <section class="content-block">
-    /** Flexible Content Block Markup Here **?
+    /** Flexible Content Block Markup Here **/
 </section>
 ```
 
