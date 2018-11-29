@@ -254,7 +254,7 @@ add_action( 'wp_head', '_s_add_og_tags' );
 Removes or Adjusts the prefix on category archive page titles.
 
 **Usage:**
-add_filter( 'get_the_archive_title', '_s_remove_archive_title_prefix' );
+`add_filter( 'get_the_archive_title', '_s_remove_archive_title_prefix' );`
 
 **Output:**
 Archive or Category title as archive name with no suffix.
