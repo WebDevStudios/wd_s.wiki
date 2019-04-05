@@ -25,7 +25,7 @@ Each ACF Content Block supports the following:
 
 A quick screenshot of background options, which come standard with every content block.
 
-![screenshot](https://dl.dropbox.com/s/uvqa00e2scbjpe3/Screenshot%202018-06-08%2013.32.00.png?dl=0)
+![Background Options](https://dl.dropbox.com/s/uhw5jzt5o8jywcv/Screenshot%202019-04-05%2014.37.32.jpg?dl=0)
 
 As backgrounds are set helper classes are added for each module:
 - `has-background` is added when a color, image, or video is in place.
@@ -33,19 +33,29 @@ As backgrounds are set helper classes are added for each module:
 - `video-as-background` is added when a video is selected.
 - `image-as-background` is added with an image selection.
 
-### Other Options
+An overlay can be added to the background element to help with text legibility.
 
-A quick screenshot of other options, which also come standard.
+### Display Options
 
-![screenshot 2018-10-26 09 22 38](https://user-images.githubusercontent.com/5230729/47576043-c1d52980-d900-11e8-9a9e-c65f61d9dc8d.jpg)
+A quick screenshot of display options, which come standard with every content block.
 
-The color picker provides access to a specific set of brand colors, defined in [extras.php](https://github.com/WebDevStudios/wd_s/blob/master/inc/extras.php#L273) and in [acf.php](https://github.com/WebDevStudios/wd_s/blob/master/inc/acf.php#L346) inside the `inc` directory.
+![Display Options](https://dl.dropbox.com/s/xi65fsd5daw9573/Screenshot%202019-04-05%2014.38.22.jpg?dl=0)
 
-![screenshot 2018-10-05](https://dl.dropbox.com/s/ppip5ucbkszuhcq/Screenshot%202018-10-05%2014.28.58.jpg?dl=0)
+The block can be set to be either full-width (to the edges of the browser) or container width (specified by the theme's `$max-width` Sass variable.
+
+The color picker provides access to a specific set of brand colors, defined in `/inc/acf.php` at https://github.com/WebDevStudios/wd_s/blob/master/inc/acf.php#L372 and https://github.com/WebDevStudios/wd_s/blob/master/inc/acf.php#L404.
+
+![Font Color Picker](https://dl.dropbox.com/s/zub0hpfz2s6aywe/Screenshot%202019-04-05%2014.40.34.jpg?dl=0)
 
 The animation dropdown provides a list of [animate.css](https://daneden.github.io/animate.css/) options to animate the selected block on load.
 
 ![](https://dl.dropbox.com/s/tszm21ccoqdj76b/Screenshot%202018-10-26%2010.59.35.jpg?dl=0)
+
+### Other Options
+
+A quick screenshot of other options, which come standard with every content block.
+
+![Other Options](https://dl.dropbox.com/s/hyxjv84vhdw1b0h/Screenshot%202019-04-05%2014.43.23.jpg?dl=0)
 
 The Start and End dates allow you to schedule a block to show or to remove, as needed. Driven by the [_s_has_block_expired()](https://github.com/WebDevStudios/wd_s/blob/master/inc/acf.php#L181) function.
 
@@ -53,6 +63,9 @@ The Start and End dates allow you to schedule a block to show or to remove, as n
 
 ### Custom ID
 By default, with no custom ID set, the ID will be set as the name of the block and the number of its position on the page. So if we're looking at the 4th block on a page and it's a Generic Content block, its default ID would be `generic-content-4`.
+
+### Custom CSS Class
+Set a custom CSS class if you need more specific styling or want to hook into existing styles.
 
 ## Block Details
 
