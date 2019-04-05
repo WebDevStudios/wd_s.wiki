@@ -79,9 +79,7 @@ The Hero Block displays a big image, video, or color background; along with Titl
 
 The Carousel Block can do everything the Hero can, plus you can create up to 12 slides in a carousel. 
 
-<p align="center">
-  <img src="https://dl.dropbox.com/s/37mezvcup361n1t/acf-content-block-carousel.gif?dl=0" alt="carousel">
-</p>
+![Carousel Screenshot](https://dl.dropbox.com/s/jti0ifuwj7lv0qc/Screenshot%202019-04-05%2014.46.43.jpg?dl=0)
 
 ### Call To Action
 
@@ -93,7 +91,7 @@ The Call To Action Block can also do everything the Hero can, except it's shorte
 
 The Generic Content Block is an exact replica of the standard WordPress post editor screen. It contains the TinyMCE WYSIWYG editor, plus support for media buttons, shortcodes, and oEmbeds.
 
-![screenshot](https://dl.dropbox.com/s/m9ugs9zgamrcja3/Screenshot%202018-06-08%2013.45.47.png?dl=0)
+![Generic Content](https://dl.dropbox.com/s/y5dopp4vtuzwk1j/Screenshot%202019-04-05%2014.47.48.jpg?dl=0)
 
 ### Two-Column
 
