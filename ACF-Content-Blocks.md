@@ -2,13 +2,14 @@ If you have the latest version of [Advanced Custom Fields Pro](https://www.advan
 
 ## Available Blocks
 
-* [Hero](#hero)
-* [Carousel](#carousel)
+* [Accordion](#accordion)
 * [Call To Action](#call-to-action)
+* [Carousel](#carousel)
 * [Generic Content](#generic-content)
-* [Two Column](#two-column)
-* [Related Posts](#related-posts)
+* [Hero](#hero)
 * [Recent Posts](#recent-posts)
+* [Related Posts](#related-posts)
+* [Two Column](#two-column)
 
 ## Block Features
 
@@ -69,17 +70,11 @@ Set a custom CSS class if you need more specific styling or want to hook into ex
 
 ## Block Details
 
-### Hero
+### Accordion
 
-The Hero Block displays a big image, video, or color background; along with Title, Text, and a Button.
+The Accordion Block allows for adding several accordion items to a block to be displayed in a single column. By default, only one accordion item can be opened at a time.
 
-![screenshot](https://dl.dropbox.com/s/xitgoepniuljwlc/Screenshot%202018-06-08%2013.27.29.png?dl=0)
-
-### Carousel
-
-The Carousel Block can do everything the Hero can, plus you can create up to 12 slides in a carousel. 
-
-![Carousel Screenshot](https://dl.dropbox.com/s/jti0ifuwj7lv0qc/Screenshot%202019-04-05%2014.46.43.jpg?dl=0)
+![Accordion](https://dl.dropbox.com/s/ldmtuyz3t7i9s2o/Screenshot%202019-04-05%2014.51.25.jpg?dl=0)
 
 ### Call To Action
 
@@ -87,17 +82,29 @@ The Call To Action Block can also do everything the Hero can, except it's shorte
 
 ![screenshot](https://dl.dropbox.com/s/3bkk8rq0vkgxexf/Screenshot%202018-06-08%2013.42.16.png?dl=0)
 
+### Carousel
+
+The Carousel Block can do everything the Hero can, plus you can create up to 12 slides in a carousel. 
+
+![Carousel Screenshot](https://dl.dropbox.com/s/jti0ifuwj7lv0qc/Screenshot%202019-04-05%2014.46.43.jpg?dl=0)
+
 ### Generic Content
 
 The Generic Content Block is an exact replica of the standard WordPress post editor screen. It contains the TinyMCE WYSIWYG editor, plus support for media buttons, shortcodes, and oEmbeds.
 
 ![Generic Content](https://dl.dropbox.com/s/y5dopp4vtuzwk1j/Screenshot%202019-04-05%2014.47.48.jpg?dl=0)
 
-### Two-Column
+### Hero
 
-The Two-Column Block allows you to create three different combinations of layouts. Media + Text. Text + Media. Or Text + Text via a WYSIWYG editor and media upload field.
+The Hero Block displays a big image, video, or color background; along with Title, Text, and a Button.
 
-![screenshot](https://dl.dropbox.com/s/l8qbha813kfhhdr/Screenshot%202018-06-08%2013.52.11.png?dl=0)
+![screenshot](https://dl.dropbox.com/s/xitgoepniuljwlc/Screenshot%202018-06-08%2013.27.29.png?dl=0)
+
+### Recent Posts
+
+The Recent Posts Block will automatically display recent posts, in a grid format, in descending order, from any post, post type, or taxonomy.
+
+![screenshot 2018-10-26 09 49 50](https://user-images.githubusercontent.com/5230729/47577592-889eb880-d904-11e8-970c-08a30acef259.jpg)
 
 ### Related Posts
 
@@ -105,8 +112,8 @@ The Related Posts block allows you to hand curated posts, pages, post types, or 
 
 ![screenshot 2018-10-26 09 50 10](https://user-images.githubusercontent.com/5230729/47577599-8b011280-d904-11e8-96c4-85ec898410f2.jpg)
 
-### Recent Posts
+### Two-Column
 
-The Recent Posts Block will automatically display recent posts, in a grid format, in descending order, from any post, post type, or taxonomy.
+The Two-Column Block allows you to create three different combinations of layouts. Media + Text. Text + Media. Or Text + Text via a WYSIWYG editor and media upload field.
 
-![screenshot 2018-10-26 09 49 50](https://user-images.githubusercontent.com/5230729/47577592-889eb880-d904-11e8-970c-08a30acef259.jpg)
+![screenshot](https://dl.dropbox.com/s/l8qbha813kfhhdr/Screenshot%202018-06-08%2013.52.11.png?dl=0)
