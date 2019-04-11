@@ -241,8 +241,9 @@ Easy mixin for media queries.
 @param {string} $orientation. default null. portrait, landscape, etc.
 
 @example scss - Usage.
-@mixin media($tablet-portrait) {
-    .test {}
+.test {
+    @include media($tablet-portrait) {
+    }
 }
 
 @example css - Output
