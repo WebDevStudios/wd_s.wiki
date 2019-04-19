@@ -343,7 +343,7 @@ List of lengths; accepts CSS shorthand.
 ```
 
 ## Pixel To EM (em)
-Convert pixels to ems eg. for a relational value of 12px write em(12) when the parent is 16px if the parent is another value say 24px write em(12, 24).
+Convert pixels to ems eg. for a relational value of 12px write `em(12)` when the parent is `16px`. If the parent is another value, say `24px`, write `em(12, 24)`.
 ```
 @example scss
 .element-one {
@@ -367,7 +367,7 @@ Convert pixels to ems eg. for a relational value of 12px write em(12) when the p
 ```
 
 ## Pixel To REM (rem)
-Convert pixels to rems eg. for a relational value of 12px write rem(12). Assumes $em-base is the font-size of <html>.
+Convert pixels to rems eg. for a relational value of 12px write rem(12). Assumes `$em-base` is the font-size of `<html>`.
 ```
 @example scss
 .element-one {
