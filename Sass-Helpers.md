@@ -5,6 +5,8 @@ Adds helper classes for easy padding and margin.
 
 In the `/assets/sass/utilities/variables/_grid-var.scss` file, there is set a `$spacing-options` list. This can be modified to add additional values for use in the helper functions below.
 
+The functions below do not need to be modified. They will automatically generate the necessary classes based on `$spacing-options`. If you ever need to add more values for additional helper classes, you need only to edit the `$spacing-options` file to do so.
+
 ### Padding
 Adds padding helper classes based on the `$spacing-options` list.
 ```
