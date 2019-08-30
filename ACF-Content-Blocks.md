@@ -1,40 +1,47 @@
 If you have the latest version of [Advanced Custom Fields Pro](https://www.advancedcustomfields.com/pro/), then you can take advantage of our ACF Content Blocks system. Content blocks are great way to manage visually manage blocks of content throughout your website. 
 
+With ACF 5.8, Gutenberg blocks can be built using Advanced Custom Fields for a shorter route from imagining a block to creating a block. Utilizing ACF the same way we used it in previous versions of wd_s, we can now create Gutenberg blocks with a little bit of PHP combined with ACF’s Field Group builder.
+
 ## Available Blocks
 
 * [Accordion](#accordion)
-* [Call To Action](#call-to-action)
 * [Carousel](#carousel)
-* [Generic Content](#generic-content)
+* [Call To Action](#call-to-action)
+* [Fifty/Fifty](#fifty-fifty)
 * [Hero](#hero)
 * [Recent Posts](#recent-posts)
 * [Related Posts](#related-posts)
-* [Two Column](#two-column)
+
+![Available Blocks](https://dl.dropbox.com/s/clfce13pof1dtr8/Screenshot%202019-08-09%2008.37.25.jpg?dl=0)
 
 ## Block Features
 
 Each ACF Content Block supports the following:
-
 * Background media (color, image, or mp4/webm video)
 * Font color
-* Scheduling 
-* Animation (via Animate.css)
+* Scheduling
+
+These options are in addition to native Gutenberg settings like:
+* Block Width
 * Custom CSS classes
+* HTML Anchor (AKA custom element ID)
 * Drag-n-Drop sorting
+
 
 ### Background Options
 
 A quick screenshot of background options, which come standard with every content block.
 
-![Background Options](https://dl.dropbox.com/s/uhw5jzt5o8jywcv/Screenshot%202019-04-05%2014.37.32.jpg?dl=0)
+![Background Options](https://dl.dropbox.com/s/72wjkkqad15brej/Screenshot%202019-08-09%2008.58.14.jpg?dl=0)
+
+Backgrounds can be set as color, image, or video. Image and Video come with the option to add an additional slightly transparent overlay for better readability.
 
 As backgrounds are set helper classes are added for each module:
-- `has-background` is added when a color, image, or video is in place.
-- `color-as-background` is added with a color selection.
-- `video-as-background` is added when a video is selected.
-- `image-as-background` is added with an image selection.
+* has-background is added when a color, image, or video is in place.
+* color-as-background is added with a color selection.
+* video-as-background is added when a video is selected.
+* image-as-background is added with an image selection.
 
-An overlay can be added to the background element to help with text legibility.
 
 ### Display Options
 
