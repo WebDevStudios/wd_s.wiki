@@ -5,8 +5,8 @@ With ACF 5.8, Gutenberg blocks can be built using Advanced Custom Fields for a s
 ## Available Blocks
 
 * [Accordion](#accordion)
-* [Carousel](#carousel)
 * [Call To Action](#call-to-action)
+* [Carousel](#carousel)
 * [Fifty/Fifty](#fifty-fifty)
 * [Hero](#hero)
 * [Recent Posts](#recent-posts)
@@ -234,11 +234,11 @@ The Carousel Block can do everything the Hero can, plus you can create up to 12 
 
 ![Carousel Screenshot](https://dl.dropbox.com/s/jti0ifuwj7lv0qc/Screenshot%202019-04-05%2014.46.43.jpg?dl=0)
 
-### Generic Content
+### Fifty-Fifty
 
-The Generic Content Block is an exact replica of the standard WordPress post editor screen. It contains the TinyMCE WYSIWYG editor, plus support for media buttons, shortcodes, and oEmbeds.
+The Fifty/Fifty Block allows you to create three different combinations of layouts. Media + Text. Text + Media. Or Text + Text via a WYSIWYG editor and media upload field.
 
-![Generic Content](https://dl.dropbox.com/s/y5dopp4vtuzwk1j/Screenshot%202019-04-05%2014.47.48.jpg?dl=0)
+![screenshot](https://dl.dropbox.com/s/l8qbha813kfhhdr/Screenshot%202018-06-08%2013.52.11.png?dl=0)
 
 ### Hero
 
@@ -257,9 +257,3 @@ The Recent Posts Block will automatically display recent posts, in a grid format
 The Related Posts block allows you to hand curated posts, pages, post types, or taxonomies... and display them in a 3-column grid.
 
 ![screenshot 2018-10-26 09 50 10](https://user-images.githubusercontent.com/5230729/47577599-8b011280-d904-11e8-96c4-85ec898410f2.jpg)
-
-### Two-Column
-
-The Two-Column Block allows you to create three different combinations of layouts. Media + Text. Text + Media. Or Text + Text via a WYSIWYG editor and media upload field.
-
-![screenshot](https://dl.dropbox.com/s/l8qbha813kfhhdr/Screenshot%202018-06-08%2013.52.11.png?dl=0)
