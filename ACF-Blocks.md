@@ -27,7 +27,6 @@ These options are in addition to native Gutenberg settings like:
 * HTML Anchor (AKA custom element ID)
 * Drag-n-Drop sorting
 
-
 ### Background Options
 
 A quick screenshot of background options, which come standard with every content block.
@@ -41,7 +40,6 @@ As backgrounds are set helper classes are added for each module:
 * color-as-background is added with a color selection.
 * video-as-background is added when a video is selected.
 * image-as-background is added with an image selection.
-
 
 ### Display Options
 
@@ -120,7 +118,6 @@ You’ll notice a couple of callbacks in this function: `_s_acf_block_registrati
 You’ll also notice a custom category: **wds-blocks**.
 
 Let’s take a look at how all of this comes together.
-
 
 #### _s_acf_block_registration_callback
 
