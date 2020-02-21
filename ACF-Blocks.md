@@ -1,4 +1,4 @@
-If you have the latest version of [Advanced Custom Fields Pro](https://www.advancedcustomfields.com/pro/), then you can take advantage of our ACF Content Blocks system. Content blocks are great way to manage visually manage blocks of content throughout your website. 
+If you have the latest version of [Advanced Custom Fields Pro](https://www.advancedcustomfields.com/pro/), then you can take advantage of our ACF Content Blocks system. Content blocks are a great way to visually manage blocks of content throughout your website. 
 
 With ACF 5.8, Gutenberg blocks can be built using Advanced Custom Fields for a shorter route from imagining a block to creating a block. Utilizing ACF the same way we used it in previous versions of wd_s, we can now create Gutenberg blocks with a little bit of PHP combined with ACF’s Field Group builder.
 
