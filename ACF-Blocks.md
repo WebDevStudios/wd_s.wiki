@@ -12,7 +12,7 @@ With ACF 5.8, Gutenberg blocks can be built using Advanced Custom Fields for a s
 * [Recent Posts](#recent-posts)
 * [Related Posts](#related-posts)
 
-![Available Blocks](https://dl.dropbox.com/s/clfce13pof1dtr8/Screenshot%202019-08-09%2008.37.25.jpg?dl=0)
+![Available Blocks](https://d.pr/i/RpCLm1+)
 
 ## Block Features
 
@@ -31,7 +31,7 @@ These options are in addition to native Gutenberg settings like:
 
 A quick screenshot of background options, which come standard with every content block.
 
-![Background Options](https://dl.dropbox.com/s/72wjkkqad15brej/Screenshot%202019-08-09%2008.58.14.jpg?dl=0)
+![Background Options](https://d.pr/i/7EINzA+)
 
 Backgrounds can be set as color, image, or video. Image and Video come with the option to add an additional slightly transparent overlay for better readability.
 
@@ -45,7 +45,7 @@ As backgrounds are set helper classes are added for each module:
 
 A quick screenshot of display options, which come standard with every content block.
 
-![Display Options](https://dl.dropbox.com/s/jaoii9r2kmxa1hw/Screenshot%202019-08-09%2008.58.23.jpg?dl=0)
+![Display Options](https://d.pr/i/CqXcBZ+)
 
 The color picker provides access to a specific set of brand colors, defined in `/inc/acf.php` at https://github.com/WebDevStudios/wd_s/blob/master/inc/acf.php#L372 and https://github.com/WebDevStudios/wd_s/blob/master/inc/acf.php#L404.
 
@@ -53,14 +53,14 @@ The color picker provides access to a specific set of brand colors, defined in `
 
 A quick screenshot of other options, which come standard with every content block.
 
-![Other Options](https://dl.dropbox.com/s/3ch0cl30otgecg5/Screenshot%202019-08-09%2008.58.29.jpg?dl=0)
+![Other Options](https://d.pr/i/Fz1xgQ+)
 
 The Start and End dates allow you to schedule a block to show or to remove, as needed. Driven by the `_s_has_block_expired()` function.
 
 ### Block Width
 By default, blocks will display full width. This can be changed by using the built-in Gutenberg block width options for each block.
 
-![Block Width](https://dl.dropbox.com/s/n750du1q4svuxv5/Screenshot%202019-08-09%2009.08.22.jpg?dl=0)
+![Block Width](https://d.pr/i/r6Mbje+)
 
 A block can either be:
 - Full Width (runs to the edges of the device screen)
@@ -69,7 +69,7 @@ A block can either be:
 ### Advanced
 A quick screenshot of advanced options, which is a core option of each Gutenberg block.
 
-![Advanced Options](https://dl.dropbox.com/s/ii1ydyp3ejiwp4c/Screenshot%202019-08-09%2008.58.35.jpg?dl=0)
+![Advanced Options](https://d.pr/i/iN9dkd+)
 
 The HTML Anchor field allows a user to specify the ID of the current block.
 
@@ -217,7 +217,7 @@ The rest of our `/inc/acf-gutenberg.php` file has some helpers to make our block
 
 The Accordion Block allows for adding several accordion items to a block to be displayed in a single column. By default, only one accordion item can be opened at a time.
 
-![Accordion](https://dl.dropbox.com/s/ldmtuyz3t7i9s2o/Screenshot%202019-04-05%2014.51.25.jpg?dl=0)
+![Accordion](https://d.pr/i/kpx3wy+)
 
 ### Call To Action
 
@@ -229,7 +229,7 @@ The Call To Action Block can also do everything the Hero can, except it's shorte
 
 The Carousel Block can do everything the Hero can, plus you can create up to 12 slides in a carousel. 
 
-![Carousel Screenshot](https://dl.dropbox.com/s/jti0ifuwj7lv0qc/Screenshot%202019-04-05%2014.46.43.jpg?dl=0)
+![Carousel](https://d.pr/i/EAptoz+)
 
 ### Fifty-Fifty
 
