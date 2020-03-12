@@ -47,7 +47,7 @@ A quick screenshot of display options, which come standard with every content bl
 
 ![Display Options](https://d.pr/i/CqXcBZ+)
 
-The color picker provides access to a specific set of brand colors, defined in `/inc/acf.php` at https://github.com/WebDevStudios/wd_s/blob/master/inc/acf.php#L372 and https://github.com/WebDevStudios/wd_s/blob/master/inc/acf.php#L404.
+The color picker provides access to a specific set of brand colors, defined in `/inc/acf.php` at https://github.com/WebDevStudios/wd_s/blob/master/inc/acf.php#L337.
 
 ### Other Options
 
