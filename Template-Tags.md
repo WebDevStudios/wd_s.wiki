@@ -40,19 +40,24 @@ Displays SVG markup for a supplied set of arguments.
 **Usage:**
 ``` php
 _s_display_svg( array(
-		'icon'  => 'facebook-square',
-		'title' => __( 'Facebook square icon', '_s' ),
-		'desc'  => __( 'A rounded square version of the Facebook logo', '_s' ),
+		'icon'         => 'facebook-square',
+		'title'        => __( 'Facebook square icon', '_s' ),
+		'desc'         => __( 'A rounded square version of the Facebook logo', '_s' ),
+		'fill'         => '#ffff00',
+		'stroke'       => '#000',
+		'stroke-width' => '0.5',
+		'height'       => '48',
+		'width'        => '48',
 	)
 );
 ```
 
 **Output:**
 ``` html
-<svg class="icon icon-facebook-square" aria-hidden="true">
-	<title>Facebook square icon</title>
-	<desc>A rounded square version of the Facebook logo</desc>
-	<use xlink:href="#icon-facebook-square"></use>
+<svg height="48" width="48" fill="#ffff00" stroke="#000" stroke-width="0.5" class="icon facebook-square" aria-labelledby="title-facebook-square-icon-11064 desc-facebook-square-icon-11064" role="img">
+    <title id="title-facebook-square-icon-11064">Facebook square icon</title>
+    <desc id="desc-facebook-square-icon-11064">A rounded square version of the Facebook logo</desc>
+    <use xlink:href="#facebook-square"></use>
 </svg>
 ```
 
@@ -66,9 +71,14 @@ Outputted by the `_s_display_svg` function and accepts the same args as above.
 **Usage:**
 ``` php
 _s_get_svg( array(
-		'icon'  => 'facebook-square',
-		'title' => __( 'Facebook square icon', '_s' ),
-		'desc'  => __( 'A rounded square version of the Facebook logo', '_s' ),
+		'icon'         => 'facebook-square',
+		'title'        => __( 'Facebook square icon', '_s' ),
+		'desc'         => __( 'A rounded square version of the Facebook logo', '_s' ),
+		'fill'         => '#ffff00',
+		'stroke'       => '#000',
+		'stroke-width' => '0.5',
+		'height'       => '48',
+		'width'        => '48',
 	)
 );
 ```
@@ -76,10 +86,10 @@ _s_get_svg( array(
 **Output**
 `Stringified svg`
 ``` html
-<svg class="icon icon-facebook-square" aria-hidden="true">
-	<title>Facebook square icon</title>
-	<desc>A rounded square version of the Facebook logo</desc>
-	<use xlink:href="#icon-facebook-square"></use>
+<svg height="48" width="48" fill="#ffff00" stroke="#000" stroke-width="0.5" class="icon facebook-square" aria-labelledby="title-facebook-square-icon-11064 desc-facebook-square-icon-11064" role="img">
+    <title id="title-facebook-square-icon-11064">Facebook square icon</title>
+    <desc id="desc-facebook-square-icon-11064">A rounded square version of the Facebook logo</desc>
+    <use xlink:href="#facebook-square"></use>
 </svg>
 ```
 
