@@ -50,7 +50,7 @@ cd /your-project/wordpress/wp-content/themes/your-theme
 
 2. Install theme dependencies
 
-```npm i`
+`npm i`
 
 ### npm Scripts
 
