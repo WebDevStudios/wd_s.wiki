@@ -12,9 +12,7 @@ The `data-target` value must correspond to the ID of an element on the same page
 
         <div class="modal-content">
             <div class="modal-header">
-                <button class="close" data-target="#modal-one" aria-label="Close">
-                    <span aria-hidden="true" class="screen-reader-text">Close</span>
-                </button>
+                <button class="close" data-target="#modal-one">Close</button>
                 <h3 class="modal-title" id="modal-title">Modal</h3>
             </div>
             <div class="modal-body">

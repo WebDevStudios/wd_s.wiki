@@ -56,10 +56,31 @@ add_filter( 'excerpt_more', '_s_excerpt_more' );
 
 **Location:** /inc/hooks.php
 
-## Add SVG Support
-`s_custom_mime_types`
+## Filter Content Output
+`_s_get_the_content`
 
-Add custom mime types, set SVG support.
+Filters WYSIWYG content with the_content filter.
+
+**Usage:**
+``` php
+function _s_get_the_content( $content ) {
+
+	// Bail if no content exists.
+	if ( empty( $content ) ) {
+		return;
+	}
+	// Returns the content.
+	return $content;
+}
+add_filter( 'the_content', '_s_get_the_content', 20 );
+```
+
+**Location:** /inc/hooks.php
+
+## Add SVG Support
+`_s_custom_mime_types`
+
+Add custom mime types to allow for uploading SVG images.
 
 **Usage:**
 ``` php
@@ -71,8 +92,29 @@ function _s_custom_mime_types( $mimes ) {
 add_filter( 'upload_mimes', '_s_custom_mime_types' );
 ```
 
-**Output:**
-No output, adds support for SVG uploads.
+**Location:** /inc/hooks.php
+
+## Add SVG Icons
+`_s_include_svg_icons`
+
+Adds SVG definitions to the footer so they can be displayed via our SVG template tag.
+
+**Usage:**
+``` php
+function _s_include_svg_icons() {
+
+	// Define SVG sprite file.
+	$svg_icons = get_template_directory() . '/build/images/icons/sprite.svg';
+
+	// If it exists, include it.
+	if ( file_exists( $svg_icons ) ) {
+		require_once $svg_icons;
+	}
+}
+add_action( 'wp_footer', '_s_include_svg_icons', 9999 );
+```
+
+**Location:** /inc/hooks.php
 
 ## Get Header Scripts
 `_s_display_customizer_header_scripts`
@@ -258,3 +300,93 @@ Removes or Adjusts the prefix on category archive page titles.
 
 **Output:**
 Archive or Category title as archive name with no suffix.
+
+## Remove Empty `p` Tags From Gutenberg
+`_s_remove_empty_p_tags_from_content`
+
+Disables wpautop to remove empty p tags in rendered Gutenberg blocks.
+
+**Usage:**
+``` php
+function _s_remove_empty_p_tags_from_content( $content ) {
+
+	// If we have blocks in place, don't add wpautop.
+	if ( has_blocks() ) {
+		return $content;
+	}
+
+	return wpautop( $content );
+}
+remove_filter( 'the_content', 'wpautop' );
+add_filter( 'the_content', '_s_remove_empty_p_tags_from_content' );
+```
+
+**Location:** /inc/hooks.php
+
+## Add Chrome Lazy Loading
+`_s_add_chrome_lazy_loading_to_images`
+
+Adds support for lazy loading images in Chrome.
+
+**Usage:**
+``` php
+function _s_add_chrome_lazy_loading_to_images( $attr ) {
+
+	$attr['loading'] = 'lazy';
+
+	return $attr;
+}
+add_filter( 'wp_get_attachment_image_attributes', '_s_add_chrome_lazy_loading_to_images' );
+```
+
+**Location:** /inc/hooks.php
+
+## Add Lazy Loading Image Attribute Support
+`_s_allow_img_attributes`
+
+Adds `loading` as a supported tag when adding images to content to support lazy loading.
+
+**Usage:**
+``` php
+function _s_allow_img_attributes( $allowedposttags ) {
+
+	$allowedposttags['img'] = array(
+		'loading' => true,
+		'width'   => true,
+		'height'  => true,
+		'src'     => true,
+		'class'   => true,
+		'srcset'  => true,
+		'alt'     => true,
+		'title'   => true,
+	);
+
+	return $allowedposttags;
+}
+add_filter( 'wp_kses_allowed_html', '_s_allow_img_attributes', 1 );
+```
+
+**Location:** /inc/hooks.php
+
+## Add Lazy Loading To Image Block
+`_s_add_lazy_loading_to_image_block`
+
+Filters the output of blocks to add Chrome native lazy loading.
+
+**Usage:**
+``` php
+function _s_add_lazy_loading_to_image_block( $block_content, $block ) {
+
+	// We only want to filter core blocks here, because our custom blocks are handled differently.
+	if ( $block['blockName'] && strpos( $block['blockName'], 'core/' ) === false ) {
+		return $block_content;
+	}
+
+	$block_content = str_replace( '<img', '<img loading="lazy"', $block_content );
+
+	return $block_content;
+}
+add_filter( 'render_block', '_s_add_lazy_loading_to_image_block', 10, 2 );
+```
+
+**Location:** /inc/hooks.php

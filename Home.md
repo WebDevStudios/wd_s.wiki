@@ -2,18 +2,19 @@
 
 Hi. I'm a starter theme called `wd_s`, or `wdunderscores`. I'm a theme meant for hacking so don't use me as a Parent Theme. Instead, try turning me into the next, most awesome, WordPress theme out there. That's what I'm here for!
 
-I feature some of the web's most proven technologies like: [Gulp](http://gulpjs.com/), [LibSass](http://sass-lang.com/), [Babel](https://babeljs.io/), [PostCSS](https://github.com/postcss/postcss), [Bourbon 4.3](http://bourbon.io/), [Neat v1.9](http://neat.bourbon.io/docs/1.9.0/), and [BrowserSync](https://www.browsersync.io/). To help you write clean code (that meets [WordPress standards](https://codex.wordpress.org/WordPress_Coding_Standards)), I'm also bundled with a [Sass Lint](https://github.com/sasstools/sass-lint), [ESLint](https://eslint.org/), and [PHPCS](https://github.com/squizlabs/PHP_CodeSniffer) linting rulesets. Did I mention that I'm also accessible? Yup. I pass both WCAG 2.0AA and Section 508 standards out of the box.
+I feature some of the web's most proven technologies like: [Tailwind](https://www.tailwindcss.com), [npm](https://www.npmjs.com/), [webpack](https://webpack.js.org/), [Sass](http://sass-lang.com/), and [PostCSS](https://github.com/postcss/postcss). To help you write clean code (that meets [WordPress standards](https://make.wordpress.org/core/handbook/best-practices/coding-standards/)), we tap into [@wordpress/scripts](https://developer.wordpress.org/block-editor/packages/packages-scripts/) for linting CSS and JavaScript. Did I mention that I'm also accessible? Yup. I pass both WCAG 2.1AA and Section 508 standards out of the box.
 
+I also support [Selective Refresh](https://make.wordpress.org/core/2016/03/22/implementing-selective-refresh-support-for-widgets/) and [Live Preview](https://codex.wordpress.org/Theme_Customization_API#Part_3:_Configure_Live_Preview_.28Optional.29) in the Theme Customizer.
 
-If that weren't enough, I also support [synchronized JSON](https://www.advancedcustomfields.com/resources/synchronized-json/) for [Advanced Custom Fields](https://www.advancedcustomfields.com/) and support both [Selective Refresh](https://make.wordpress.org/core/2016/03/22/implementing-selective-refresh-support-for-widgets/) and [Live Preview](https://codex.wordpress.org/Theme_Customization_API#Part_3:_Configure_Live_Preview_.28Optional.29) in the Theme Customizer.
+Looking to use some of our custom Gutenberg blocks? It's easy! Add the [WDS Blocks](https://github.com/WebDevStudios/wds-blocks) plugin for a quick starter including our Accordion and Carousel bloocks.
 
-If you have the latest version of [Advanced Custom Fields Pro](https://www.advancedcustomfields.com/pro/), then you can take advantage of our [ACF Content Blocks](https://github.com/WebDevStudios/wd_s/wiki/ACF-Content-Blocks) system. Content Blocks are great way to "visually manage blocks of content" throughout your website.
+Looking to use some of our Advanced Custom Fields Gutenberg Blocks? It's also easy! Add the [WDS ACF Blocks](https://github.com/WebDevStudios/wds-acf-blocks) plugin for a whole set of blocks built with ACF including: Accordion, Carousel, Call To Action, Fifty/Fifty, Hero, Recent Posts, and Related Posts.
 
 ## Getting Started
 
 ### Prerequisites
 
-Because I'm bundled with Gulp, basic knowledge of the command line and the following dependencies are required: either [Yarn](https://yarnpkg.com) or [Node](https://nodejs.org), [Gulp CLI](https://github.com/gulpjs/gulp-cli) (`npm install -g gulp-cli`), and [Bower](https://bower.io/) (`npm install -g bower`).
+Because I'm bundled with npm packages, basic knowledge of the command line and the following dependencies are required: [Node](https://nodejs.org/), [npm](https://npmjs.com), [@wordpress/scripts](https://developer.wordpress.org/block-editor/packages/packages-scripts/), and [Webpack](https://webpack.js.org/).
 
 ### Quick Start
 If you want to keep it simple, head over to [https://wdunderscores.com](https://wdunderscores.com) and generate your `wd_s` based theme from there. You just input the name of the theme you want to create, click the "Generate" button, and you get your ready-to-awesomize starter theme.
@@ -47,39 +48,19 @@ After you've installed and activated me. It's time to setup Gulp.
 cd /your-project/wordpress/wp-content/themes/your-theme
 ```
 
-2) Install theme dependencies (use either Yarn or NPM)
+2. Install theme dependencies
 
-Yarn
-``` bash
-yarn install && bower install
-```
-NPM
-``` bash
-npm install && bower install
-```
-![Install and Gulp](https://dl.dropboxusercontent.com/s/cj1p6xjz51cpckq/wd_s-install.gif?dl=0)
+```npm i`
 
-### Gulp Tasks
+### npm Scripts
 
 From the command line, type any of the following to perform an action:
 
-`gulp watch` - Automatically handle changes to CSS, JS, SVGs, and image sprites. Also kicks off BrowserSync.
+From the command line, type any of the following to perform an action:
 
-`gulp icons` - Minify, concatenate, and clean SVG icons.
+`npm run build` - Compile and build all assets.
 
-`gulp i18n` - Scan the theme and create a POT file.
-
-`gulp sass:lint` - Run Sass against WordPress code standards.
-
-`gulp js:lint` - Run Javascript against WordPress code standards.
-
-`gulp scripts` - Concatenate and minify javascript files.
-
-`gulp sprites` - Generate an image sprite and the associated Sass (sprite.png).
-
-`gulp styles` - Compile, prefix, combine media queries, and minify CSS files.
-
-`gulp` - Runs the following tasks at the same time: i18n, icons, scripts, styles, sprites.
+`npm run start` - Automatically handle changes to CSS, JS, SVGs, and image sprites.
 
 ## Contributing and Support
 
