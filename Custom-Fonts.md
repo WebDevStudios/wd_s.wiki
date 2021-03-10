@@ -42,9 +42,7 @@ new CopyWebpackPlugin( {
 } ),
 ```
 
-4. Build. In your terminal, type `npm run build` and press enter.
-
-This should copy all of the fonts over to `build/fonts/`
+4. Build. In your terminal, type `npm run build` and press enter. This should copy all of the fonts over to `build/fonts/`, making them available in the theme.
 
 ## Step 3: Create `_fonts.scss`
 
