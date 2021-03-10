@@ -15,7 +15,7 @@ This section will show you how to add custom fonts to wd_s 2.0+.
 
 You will need to tell Webpack to copy the fonts over to the `build/` directory.
 
-Add the following to the `new CopyWebpackPlugin` object:
+1. Add the following to the `new CopyWebpackPlugin` object:
 
 ```js
 // webpack.config.js
@@ -46,7 +46,7 @@ new CopyWebpackPlugin( {
 } ),
 ```
 
-4. Build. In your terminal, type `npm run build` and press enter. This should copy all of the fonts over to `build/fonts/`, making them available in the theme.
+2. Build. In your terminal, type `npm run build` and press enter. This should copy all of the fonts over to `build/fonts/`, making them available in the theme.
 
 ---
 
