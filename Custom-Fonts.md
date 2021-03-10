@@ -5,7 +5,7 @@ This section will show you how to add custom fonts to wd_s 2.0+.
 ### Step One: Add Fonts
 
 1. Create a new `fonts/` directory inside `src/`
-2. Drop your `.woff` or `.woff2` fonts into `src/fonts`
+2. Drop your `.woff` or `.woff2` fonts into `src/fonts/`
 
 ### Step Two: Configure Webpack
 
@@ -39,7 +39,7 @@ new CopyWebpackPlugin( {
        context: path.resolve( process.cwd(), 'src/fonts' ),
     },
   ],
-} )
+} ),
 ```
 
 4. Build. In your terminal, type `npm run build` and press enter.
@@ -48,7 +48,7 @@ This should copy all of the fonts over to `build/fonts/`
 
 ## Step 3: Create `_fonts.scss`
 
-1. Inside `src/scss/base` create a new file and name it `_fonts.scss`
+1. Inside `src/scss/base/` create a new file and name it `_fonts.scss`
 2. Add your `@font-face` declarations:
 
 ```css
@@ -92,13 +92,11 @@ TailwindCSS supports custom font declarations. See https://tailwindcss.com/docs/
 ```js
 // tailwind.config.js
 module.exports = {
-        ...
-	theme: {
-          fontFamily: {
-            sans: [ 'Cabin', 'sans-serif' ],
-            serif: [ 'Droid Serif', 'serif' ],
-        },
-        ...
+  theme: {
+    fontFamily: {
+      sans: [ 'Cabin', 'sans-serif' ],
+      serif: [ 'Droid Serif', 'serif' ],
+    },
 ```
 
 ## Wrap Up
