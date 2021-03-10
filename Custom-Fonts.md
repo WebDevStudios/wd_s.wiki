@@ -82,7 +82,7 @@ This should copy all of the fonts over to `build/fonts/`
 @import 'fonts';
 ```
 
-## Configure TailwindCSS
+## Step 4: Configure TailwindCSS
 
 TailwindCSS supports custom font declarations. See https://tailwindcss.com/docs/font-family#font-families for more information.
 
