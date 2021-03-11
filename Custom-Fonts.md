@@ -67,7 +67,7 @@ new CopyWebpackPlugin( {
 }
 
 @font-face {
-  font-family: 'Cabin';
+  font-family: Cabin;
   src: local( 'Cabin Regular' ), local( 'Cabin-Regular' ),
   url( '../fonts/Cabin-Regular.woff2' ) format( 'woff2' );
   font-weight: 400;
