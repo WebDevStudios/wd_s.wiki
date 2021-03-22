@@ -66,6 +66,10 @@ From the command line, type any of the following to perform an action:
 
 `npm run start:sync` - Automatically handle changes to PHP, CSS, JS, SVGs, and image sprites – and see the changes refresh in your browser via Browsersync!
 
+`npm run theme:node` - Similar to `npm run build` except it only executes the node-based build actions (skips `theme:pot`, see below). Useful for continuous integration environments where a container may specifically be set up just for node/npm.
+
+`npm run theme:pot` - Compiles language templates. Requires [Composer](https://getcomposer.org/) & [WP-CLI](https://wp-cli.org/).
+
 ## Contributing and Support
 
 Your contributions and [support tickets](https://github.com/WebDevStudios/wd_s/issues) are welcome. Please see our [guidelines](https://github.com/WebDevStudios/wd_s/blob/master/.github/CONTRIBUTING.md) before submitting a pull request.
