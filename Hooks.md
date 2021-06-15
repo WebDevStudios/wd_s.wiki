@@ -9,7 +9,7 @@ wd_s offers a handful of hooks and filters to tap into and customize WordPress f
 **Output:**
 Adds class names to the `<body>` tag based on the location, template type, or browser type.
 
-**Location:** /inc/hooks.php
+**Location:** `/inc/hooks.php`
 
 ## Flush Categorized Blog Transient
 `_s_category_transient_flusher`
@@ -20,7 +20,7 @@ Flush out the transients used in _s_categorized_blog.
 
 **Output:** No output. By hooking into `save_post`, we are assured that the transient is flushed each time a post is saved.
 
-**Location:** /inc/hooks.php
+**Location:** `/inc/hooks.php`
 
 ## Custom Read More Link
 `_s_content_more_link`
@@ -37,7 +37,7 @@ add_filter( 'the_content_more_link', '_s_content_more_link' );
 
 **Output:** `<a class="more-link" href="http://wdunderscores.dev/2013/03/15/more-tag/">Read More…</a>`
 
-**Location:** /inc/hooks.php
+**Location:** `/inc/hooks.php`
 
 ## Custom Excerpt More Output
 `_s_excerpt_more`
@@ -54,7 +54,7 @@ add_filter( 'excerpt_more', '_s_excerpt_more' );
 
 **Output:** `<a class="more-link" href="http://wdunderscores.dev/2013/01/11/markup-and-formatting/">Read more…</a>`
 
-**Location:** /inc/hooks.php
+**Location:** `/inc/hooks.php`
 
 ## Filter Content Output
 `_s_get_the_content`
@@ -75,7 +75,7 @@ function _s_get_the_content( $content ) {
 add_filter( 'the_content', '_s_get_the_content', 20 );
 ```
 
-**Location:** /inc/hooks.php
+**Location:** `/inc/hooks.php`
 
 ## Add SVG Support
 `_s_custom_mime_types`
@@ -92,7 +92,7 @@ function _s_custom_mime_types( $mimes ) {
 add_filter( 'upload_mimes', '_s_custom_mime_types' );
 ```
 
-**Location:** /inc/hooks.php
+**Location:** `/inc/hooks.php`
 
 ## Add SVG Icons
 `_s_include_svg_icons`
@@ -114,7 +114,7 @@ function _s_include_svg_icons() {
 add_action( 'wp_footer', '_s_include_svg_icons', 9999 );
 ```
 
-**Location:** /inc/hooks.php
+**Location:** `/inc/hooks.php`
 
 ## Get Header Scripts
 `_s_display_customizer_header_scripts`
@@ -288,7 +288,7 @@ add_action( 'wp_head', '_s_add_og_tags' );
 <meta name="description" content="This post should display a featured image, if the theme supports it. Non-square images can provide some unique styling issues. This post tests a vertical featured image." />
 ```
 
-**Location:** /inc/hooks.php
+**Location:** `/inc/hooks.php`
 
 ## Remove Archive Title Defaults
 `_s_remove_archive_title_prefix`
@@ -321,7 +321,7 @@ remove_filter( 'the_content', 'wpautop' );
 add_filter( 'the_content', '_s_remove_empty_p_tags_from_content' );
 ```
 
-**Location:** /inc/hooks.php
+**Location:** `/inc/hooks.php`
 
 ## Add Chrome Lazy Loading
 `_s_add_chrome_lazy_loading_to_images`
@@ -339,7 +339,7 @@ function _s_add_chrome_lazy_loading_to_images( $attr ) {
 add_filter( 'wp_get_attachment_image_attributes', '_s_add_chrome_lazy_loading_to_images' );
 ```
 
-**Location:** /inc/hooks.php
+**Location:** `/inc/hooks.php`
 
 ## Add Lazy Loading Image Attribute Support
 `_s_allow_img_attributes`
@@ -366,7 +366,7 @@ function _s_allow_img_attributes( $allowedposttags ) {
 add_filter( 'wp_kses_allowed_html', '_s_allow_img_attributes', 1 );
 ```
 
-**Location:** /inc/hooks.php
+**Location:** `/inc/hooks.php`
 
 ## Add Lazy Loading To Image Block
 `_s_add_lazy_loading_to_image_block`
@@ -389,4 +389,4 @@ function _s_add_lazy_loading_to_image_block( $block_content, $block ) {
 add_filter( 'render_block', '_s_add_lazy_loading_to_image_block', 10, 2 );
 ```
 
-**Location:** /inc/hooks.php
+**Location:** `/inc/hooks.php`
