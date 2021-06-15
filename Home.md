@@ -14,10 +14,6 @@ Looking to use some of our Advanced Custom Fields Gutenberg Blocks? It's also ea
 
 ## Getting Started
 
-### Prerequisites
-
-Because I'm bundled with npm packages, basic knowledge of the command line and the following dependencies are required: [Node](https://nodejs.org/), [npm](https://npmjs.com), [@wordpress/scripts](https://developer.wordpress.org/block-editor/packages/packages-scripts/), and [Webpack](https://webpack.js.org/).
-
 ### Quick Start
 If you want to keep it simple, head over to [https://wdunderscores.com](https://wdunderscores.com) and generate your `wd_s` based theme from there. You just input the name of the theme you want to create, click the "Generate" button, and you get your ready-to-awesomize starter theme.
 
@@ -25,7 +21,7 @@ If you want to keep it simple, head over to [https://wdunderscores.com](https://
 
 If you want to set me up manually:
 
-1) [Download](https://github.com/WebDevStudios/wd_s/archive/master.zip) and extract the zip into your `wp-content/themes` directory and rename `wd_s-master` to fit your needs.
+1) [Download](https://github.com/WebDevStudios/wd_s/archive/main.zip) and extract the zip into your `wp-content/themes` directory and rename `wd_s-main` to fit your needs.
 
 2) Find & Replace
 
@@ -40,9 +36,7 @@ You'll need to change all instances of the names: `_s`.
 * Search for `_s.com` and replace with: `project-name.dev` to match your local development URL
 * Edit the theme information in the header of style.scss to meet your needs
 
-## Development
-
-After you've installed and activated me. It's time to setup Gulp.
+## Installation
 
 1) From the command line, change directories to your new theme directory
 
@@ -50,26 +44,27 @@ After you've installed and activated me. It's time to setup Gulp.
 cd /your-project/wordpress/wp-content/themes/your-theme
 ```
 
-2. Install theme dependencies
+2. Install theme dependencies and trigger initial build.
 
-`npm i`
+```bash
+npm i --legacy-peer-deps
+```
 
-### npm Scripts
+### Development
 
 From the command line, type any of the following to perform an action:
 
-From the command line, type any of the following to perform an action:
+Command | Action
+:- | :-
+`npm run watch` | Builds assets and starts Live Reload and Browsersync servers
+`npm run start` | Builds assets and starts Live Reload server
+`npm run build` | Builds production-ready assets for a deployment
+`npm run lint` | Check all CSS, JS, MD, and PHP files for errors
+`npm run format` | Fix all CSS, JS, MD, and PHP formatting errors automatically
 
-`npm run build` - Compile and build all assets.
-
-`npm run start` - Automatically handle changes to CSS, JS, SVGs, and image sprites.
-
-`npm run start:sync` - Automatically handle changes to PHP, CSS, JS, SVGs, and image sprites – and see the changes refresh in your browser via Browsersync!
-
-`npm run theme:node` - Similar to `npm run build` except it only executes the node-based build actions (skips `theme:pot`, see below). Useful for continuous integration environments where a container may specifically be set up just for node/npm.
-
-`npm run theme:pot` - Compiles language templates. Requires [Composer](https://getcomposer.org/) & [WP-CLI](https://wp-cli.org/).
 
 ## Contributing and Support
 
-Your contributions and [support tickets](https://github.com/WebDevStudios/wd_s/issues) are welcome. Please see our [guidelines](https://github.com/WebDevStudios/wd_s/blob/master/.github/CONTRIBUTING.md) before submitting a pull request.
+Your contributions and [support tickets](https://github.com/WebDevStudios/wd_s/issues) are welcome. Please see our [contributing guidelines](https://github.com/WebDevStudios/wd_s/blob/main/CONTRIBUTING.md) before submitting a pull request.
+
+wd_s is free software, and is released under the terms of the GNU General Public License version 2 or any later version. See [LICENSE.md](https://github.com/WebDevStudios/wd_s/blob/main/LICENSE.md) for complete license.
