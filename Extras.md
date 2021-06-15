@@ -16,7 +16,7 @@ if ( _s_categorized_blog() ) {
 
 **Output:** There is no output; this template tag returns `true` or `false` depending on the number of categories present on a site.
 
-**Location:** /inc/extras.php
+**Location:** `/inc/extras.php`
 
 ## Get Attachment ID
 `_s_get_attachment_id_from_url`
@@ -27,7 +27,7 @@ Get an attachment ID from its URL.
 
 **Output:** `1040`
 
-**Location:** /inc/extras.php
+**Location:** `/inc/extras.php`
 
 ## Copyright Year Shortcode
 `_s_copyright_year`
@@ -48,4 +48,4 @@ Shortcode to display copyright year.
 2015 / 2018
 ```
 
-**Location:** /inc/extras.php
+**Location:** `/inc/extras.php`
