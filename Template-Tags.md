@@ -15,7 +15,7 @@ Prints HTML with meta information for the current post-date/time and author.
 
 <span class="byline"> by <span class="author vcard"><a class="url fn n" href="http://wdunderscores.dev/author/webdevstudios/">WebDevStudios</a></span></span>
 ```
-**Location:** /inc/template-tags.php
+**Location:** `/inc/template-tags.php`
 
 ## Entry Footer
 `_s_entry_footer`
@@ -30,7 +30,7 @@ Prints HTML with meta information for the categories, tags and comments.
 <span class="comments-link"><a href="http://wdunderscores.dev/2013/01/07/sticky/#respond">Leave a comment</a></span>
 <span class="edit-link"><a class="post-edit-link" href="http://wdunderscores.dev/wp-admin/post.php?post=1241&amp;action=edit">Edit <span class="screen-reader-text">"Sticky"</span></a></span>
 ```
-**Location:** /inc/template-tags.php
+**Location:** `/inc/template-tags.php`
 
 ## Display SVG Image
 `_s_display_svg`
@@ -74,7 +74,7 @@ _s_display_svg( array(
 </svg>
 ```
 
-**Location:** /inc/template-tags.php
+**Location:** `/inc/template-tags.php`
 
 ## Get SVG
 `_s_get_svg`
@@ -125,7 +125,7 @@ echo _s_get_the_title( array(
 
 **Output:** `If this were a long post title, it would cut...`
 
-**Location:** /inc/template-tags.php
+**Location:** `/inc/template-tags.php`
 
 ## Trim Excerpt Length
 `_s_get_the_excerpt`
@@ -145,7 +145,7 @@ echo _s_get_the_excerpt( array(
 
 **Output:** `If this were the post excerpt, it would be cut...`
 
-**Location:** /inc/template-tags.php
+**Location:** `/inc/template-tags.php`
 
 ## Display Copyright Text
 `_s_display_copyright_text`
@@ -156,7 +156,7 @@ Echo the copyright text saved in the Customizer.
 
 **Output:** `<span class="copyright-text">This is some <strong>very important</strong> copyright text and it contains <a href="http://www.webdevstudios.com" title="a link to another site">a link!</a></span>`
 
-**Location:** /inc/template-tags.php
+**Location:** `/inc/template-tags.php`
 
 ## Display Social Links (via Customizer)
 `_s_display_social_network_links`
@@ -195,7 +195,7 @@ Display the social links saved in the [customizer](https://github.com/WebDevStud
 </ul>
 ```
 
-**Location:** /inc/template-tags.php
+**Location:** `/inc/template-tags.php`
 
 ## Display Numeric Pagination
 `_s_display_numeric_pagination`
@@ -217,7 +217,7 @@ The template tag accepts an array of arguments to customize the markup and funct
 </nav>
 ```
 
-**Location:** /inc/template-tags.php
+**Location:** `/inc/template-tags.php`
 
 ## Mobile Menu
 `_s_display_mobile_menu`
@@ -258,4 +258,4 @@ The menu will not display unless a primary or mobile menu is set in the admin. I
 
 Styles are located in [_mobile-navigation.scss](https://github.com/WebDevStudios/wd_s/blob/master/assets/sass/modules/navigation/_mobile-navigation.scss).
 
-**Location:** /inc/template-tags.php
+**Location:** `/inc/template-tags.php`
