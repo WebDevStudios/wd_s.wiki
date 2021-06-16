@@ -7,7 +7,7 @@ This section will show you how to add custom fonts to wd_s 2.0+.
 ### Step One: Add Fonts
 
 1. Create a new `fonts/` directory inside `src/`
-2. Drop your `.woff` or `.woff2` fonts into `src/fonts/`
+2. Drop your `.woff2` fonts into `src/fonts/`
 
 ---
 
@@ -20,7 +20,7 @@ You will need to tell Webpack to copy the fonts over to the `build/` directory.
 ```js
 // webpack.config.js
 {
-  from: '**/*.{woff,woff2}',
+  from: '*.woff2',
   to: 'fonts/[path][name].[ext]',
   context: path.resolve( process.cwd(), 'src/fonts' ),
 },
@@ -38,7 +38,7 @@ new CopyWebpackPlugin( {
        context: path.resolve( process.cwd(), 'src/images' ),
     },
     {
-       from: '**/*.{woff,woff2}',
+       from: '*.woff2',
        to: 'fonts/[path][name].[ext]',
        context: path.resolve( process.cwd(), 'src/fonts' ),
     },
