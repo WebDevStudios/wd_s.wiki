@@ -7,7 +7,7 @@ This section will show you how to add custom fonts to wd_s 2.0+.
 ### Step One: Add Fonts
 
 1. Create a new `fonts/` directory inside `src/`
-2. Drop your `.woff2` fonts into `src/fonts/`
+2. Drop your `.woff2` fonts into `src/fonts/` (`.woff2` is support in all browsers now! It's the only font type you need)
 
 ---
 
