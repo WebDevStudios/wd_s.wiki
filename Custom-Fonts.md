@@ -21,7 +21,7 @@ You will need to tell Webpack to copy the fonts over to the `build/` directory.
 // webpack.config.js
 {
   from: '*.woff2',
-  to: 'fonts/[path][name].[ext]',
+  to: 'fonts/[path][name][ext]',
   context: path.resolve( process.cwd(), 'src/fonts' ),
 },
 ```
