@@ -2,18 +2,33 @@
 
 wd_s offers a handful of template tags for your use right out of the box in order to take the legwork out of creating template tags to handle simple WordPress functionality. Here is a list of what we include and how to use it in your theme.
 
-## Post Meta Information
-`_s_posted_on`
+## Post Date
+`_s_post_date`
 
-Prints HTML with meta information for the current post-date/time and author.
+Prints HTML with the post date for the current post.
 
-**Usage:** `<?php _s_posted_on(); ?>`
+**Usage:** `<?php _s_post_date(); ?>`
 
 **Output:**
 ``` html
-<span class="posted-on">Posted on <a href="http://wdunderscores.dev/2013/01/07/sticky/" rel="bookmark"><time class="entry-date published updated" datetime="2013-01-07T07:07:21+00:00">January 7, 2013</time></a></span>
+<time class="entry-date published" datetime="2021-10-12T16:27:10+00:00">October 12, 2021</time>
+```
+**Location:** `/inc/template-tags.php`
 
-<span class="byline"> by <span class="author vcard"><a class="url fn n" href="http://wdunderscores.dev/author/webdevstudios/">WebDevStudios</a></span></span>
+## Post Author
+`_s_post_author`
+
+Prints HTML with the post author for the current post.
+
+**Usage:** `<?php _s_post_author(); ?>`
+
+**Output:**
+``` html
+<span class="post-author">
+     by <span class="author vcard">
+	<a class="url fn n" href="http://wds-dev.local/author/admin/">admin</a>
+     </span>
+</span>
 ```
 **Location:** `/inc/template-tags.php`
 
