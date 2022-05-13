@@ -183,27 +183,6 @@ module.exports = {
 
 Let's break it down into sections.
 
-### Purge
-We want to ensure that our compiled stylesheet is as trim as possible. This section of the config file tells Tailwind where to look for potential usage of Tailwind classes. Anything found in any PHP file in our theme or in a JS file in our `/src/js/components/` directory will be included in our compiled stylesheet.
-
-For example, Tailwind includes a number of preset color values out of the box. However, unless we include something like `bg-red-700` as a class on an element in one of our noted PHP or JS files, the styles for that particular class will not be compiled into our stylesheet.
-
-This will keep only the styles necessary for our theme to function to be included in our compiled stylesheet.
-
-We're also telling Tailwind to purge its `utilities` layer which will also trim anything not used out of our compiled stylesheet.
-
-**Usage:**
-``` js
-purge: {
-	content: [
-		'./**/*.php',
-		'./src/components/*.js',
-	],
-	layers: ['utilities'],
-	mode: 'layers',
-},
-```
-
 ### Theme Override: Font Size
 By default, [Tailwind sets font sizes](https://tailwindcss.com/docs/font-size). However, the sizes Tailwind uses aren't set on the `16px`/`1rem` system we've used in the past.
 
@@ -336,18 +315,6 @@ extend: {
 	},
 },
 ```
-
-## Future Proofing
-More information on this can be found in the [Tailwind documentation](https://tailwindcss.com/docs/upcoming-changes#purge-layers-by-default).
-
-In Tailwind's own words:
-> Tailwind v1.8.0 introduced new `layers` purge mode which will be the default in v2.0. It purges all layers (`base`, `components`, and `utilities`) by default, whereas the previous default mode (`conservative`, now deprecated) only purged the `utilities` layer.
-
-> With the introduction of the new `preserveHtmlElements` purge option (which is `true` by default), we consider this more aggressive purging mode very safe, and it is unlikely to actually be a breaking change in your application.
-
-> You should see an even smaller CSS file by default with the new `layers` mode enabled, and shouldn't see any negative consequences unless you were deliberately relying on the fact that Tailwind was previously not purging the `base` or `components` layers by default.
-
-> To opt-in to using the new layers mode by default, use the `purgeLayersByDefault` flag.
 
 **Usage:**
 ``` js
