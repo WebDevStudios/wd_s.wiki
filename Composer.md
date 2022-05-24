@@ -12,6 +12,46 @@ wd_s uses Composer to run a few different processes:
 - [PHP Formatting](#php-formatting)
 - [Language File Generation](#language-file-generation)
 
+## Our Config File
+This is what our Composer file looks like:
+```json
+{
+	"name": "webdevstudios/wd_s",
+	"description": "A starter theme from WebDevStudios.",
+	"type": "wordpress-theme",
+	"license": "GPL-2.0-or-later",
+	"authors": [
+		{
+			"name": "WebDevStudios",
+			"email": "contact@webdevstudios.com"
+		}
+	],
+	"config": {
+		"platform": {
+			"php": "7.4"
+		},
+		"allow-plugins": {
+			"composer/installers": true,
+			"dealerdirect/phpcodesniffer-composer-installer": true
+		}
+	},
+	"require": {
+		"composer/installers": "^2.0.0"
+	},
+	"require-dev": {
+		"dealerdirect/phpcodesniffer-composer-installer": "^0.7.1",
+		"phpcompatibility/phpcompatibility-wp": "^2.1.1",
+		"wp-cli/wp-cli-bundle": "^2.5.0",
+		"wp-coding-standards/wpcs": "^2.3.0"
+	},
+	"scripts": {
+		"format": "phpcbf --report=summary,source",
+		"lint": "phpcs --report=summary,source",
+		"pot": "wp i18n make-pot . build/languages/_s.pot --exclude=node_modules,vendor,build --allow-root"
+	}
+}
+```
+
 ## PHP Linting
 In our `package.json` file, `lint:php` taps into Composer by running `composer run-script lint`. In doing so, we're looking for any issues found in our PHP issues related to coding standards. As this is a WordPress theme, we default to WordPress coding standards to keep in line with WordPress' overall goals for code quality.
 
