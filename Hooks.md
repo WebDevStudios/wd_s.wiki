@@ -12,31 +12,57 @@ Adds class names to the `<body>` tag based on the location, template type, or br
 
 **Location:** `/inc/hooks.php`
 
+## Adds Defer Attribute
+
+`add_defer_attribute`
+
+Adds a 'defer' attribute to a specified enqueued script, by handle.
+
+**Usage:**
+
+```php
+function add_defer_attribute( $tag, $handle ) {
+
+ $scripts_to_defer = [ 'wds-alpine' ];
+
+ foreach ( $scripts_to_defer as $defer_script ) {
+  if ( $defer_script === $handle ) {
+   return str_replace( ' src', ' defer="defer" src', $tag );
+  }
+ }
+
+ return $tag;
+}
+add_filter( 'script_loader_tag', __NAMESPACE__ . '\add_defer_attribute', 10, 2 );
+```
+
 ## Flush Categorized Blog Transient
 
-`_s_category_transient_flusher`
+`category_transient_flusher`
 
 Flush out the transients used in _s_categorized_blog.
 
-**Usage:** `<?php add_action( 'save_post', '_s_category_transient_flusher' ); ?>`
+**Usage:**
+`<?php add_action( 'save_post', __NAMESPACE__ . '\category_transient_flusher' ); ?>`
+`<?php add_action( 'delete_category', __NAMESPACE__ . '\category_transient_flusher' ); ?>`
 
-**Output:** No output. By hooking into `save_post`, we are assured that the transient is flushed each time a post is saved.
+**Output:** No output. By hooking into `save_post` or `delete_category`, we are assured that the transient is flushed each time a post is saved or a category deleted.
 
 **Location:** `/inc/hooks.php`
 
 ## Custom Read More Link
 
-`_s_content_more_link`
+`content_more_link`
 
 Customize "Read More" string on <!-- more --> with the_content();
 
 **Usage:**
 
 ``` php
-function _s_content_more_link() {
+function content_more_link() {
  return ' <a class="more-link" href="' . get_permalink() . '">' . esc_html__( 'Read More', '_s' ) . '...</a>';
 }
-add_filter( 'the_content_more_link', '_s_content_more_link' );
+add_filter( 'the_content_more_link', __NAMESPACE__ . '\content_more_link' );
 ```
 
 **Output:** `<a class="more-link" href="http://wdunderscores.dev/2013/03/15/more-tag/">Read More…</a>`
@@ -45,17 +71,17 @@ add_filter( 'the_content_more_link', '_s_content_more_link' );
 
 ## Custom Excerpt More Output
 
-`_s_excerpt_more`
+`excerpt_more`
 
 Customize the [...] on `the_excerpt()`
 
 **Usage:**
 
 ``` php
-function _s_excerpt_more( $more ) {
+function excerpt_more( $more ) {
  return sprintf( ' <a class="more-link" href="%1$s">%2$s</a>', get_permalink( get_the_ID() ), esc_html__( 'Read more...', '_s' ) );
 }
-add_filter( 'excerpt_more', '_s_excerpt_more' );
+add_filter( 'excerpt_more',  __NAMESPACE__ . '\excerpt_more' );
 ```
 
 **Output:** `<a class="more-link" href="http://wdunderscores.dev/2013/01/11/markup-and-formatting/">Read more…</a>`
@@ -64,85 +90,84 @@ add_filter( 'excerpt_more', '_s_excerpt_more' );
 
 ## Filter Content Output
 
-`_s_get_the_content`
+`get_the_content`
 
 Filters WYSIWYG content with the_content filter.
 
 **Usage:**
 
 ``` php
-function _s_get_the_content( $content ) {
-
- // Bail if no content exists.
- if ( empty( $content ) ) {
-  return;
- }
- // Returns the content.
- return $content;
+function get_the_content( $content ) {
+ return ! empty( $content ) ? $content : false;
 }
-add_filter( 'the_content', '_s_get_the_content', 20 );
+
+add_filter( 'the_content', __NAMESPACE__ . '\get_the_content', 20 );
 ```
 
 **Location:** `/inc/hooks.php`
 
 ## Add SVG Support
 
-`_s_custom_mime_types`
+`custom_mime_types`
 
 Add custom mime types to allow for uploading SVG images.
 
 **Usage:**
 
 ``` php
-function _s_custom_mime_types( $mimes ) {
+function custom_mime_types( $mimes ) {
  $mimes['svg']  = 'image/svg+xml';
  $mimes['svgz'] = 'image/svg+xml';
+
  return $mimes;
 }
-add_filter( 'upload_mimes', '_s_custom_mime_types' );
+
+add_filter( 'upload_mimes', __NAMESPACE__ . '\custom_mime_types' );;
 ```
 
 **Location:** `/inc/hooks.php`
 
 ## Add SVG Icons
 
-`_s_include_svg_icons`
+`include_svg_icons`
 
 Adds SVG definitions to the footer so they can be displayed via our SVG template tag.
 
 **Usage:**
 
 ``` php
-function _s_include_svg_icons() {
-
+function include_svg_icons() {
  // Define SVG sprite file.
  $svg_icons = get_template_directory() . '/build/images/icons/sprite.svg';
 
  // If it exists, include it.
  if ( file_exists( $svg_icons ) ) {
+  echo '<div class="svg-sprite-wrapper">';
   require_once $svg_icons;
+  echo '</div>';
  }
 }
-add_action( 'wp_footer', '_s_include_svg_icons', 9999 );
+
+add_action( 'wp_footer', __NAMESPACE__ . '\include_svg_icons', 9999 );
 ```
 
 **Location:** `/inc/hooks.php`
 
 ## Get Header Scripts
 
-`_s_display_customizer_header_scripts`
+`display_customizer_header_scripts`
 
 Get scripts from customizer field to output in the header. More info in the [Customizer Wiki](https://github.com/WebDevStudios/wd_s/wiki/Customizer).
 
 ## Get Footer Scripts
 
-`_s_display_customizer_footer_scripts`
+`display_customizer_footer_scripts`
 
 Get scripts from customizer field to output in the footer. More info in the [Customizer Wiki](https://github.com/WebDevStudios/wd_s/wiki/Customizer).
 
 ## OG Meta Tags
 
-`_s_add_og_tags`
+`add_og_tags`
 
 Sometimes a client doesn't use Yoast SEO or another SEO plugin. In those cases, we still want to make sure they have reliable meta tags in place to display robust post cards when content is shared via Facebook, Twitter, etc.
 
@@ -162,8 +187,7 @@ If Yoast isn't active, we build our meta tags based on a set of conditions as we
 
 ``` php
 <?php
-function _s_add_og_tags() {
-
+function add_og_tags() {
  // Bail if Yoast is installed, since it will handle things.
  if ( class_exists( 'WPSEO_Options' ) ) {
   return '';
@@ -187,7 +211,7 @@ function _s_add_og_tags() {
  $default_url = get_permalink();
 
  // Set our base description.
- $default_base_description = ( get_bloginfo( 'description' ) ) ? get_bloginfo( 'description' ) : esc_html__( 'Visit our website to learn more.', '_s' );
+ $default_base_description = ( get_bloginfo( 'description' ) ) ? get_bloginfo( 'description' ) : esc_html__( 'Visit our website to learn more.', 'wds' );
 
  // Set the card type.
  $default_type = 'article';
@@ -227,13 +251,14 @@ function _s_add_og_tags() {
 
   $term_name      = single_term_title( '', false );
   $card_title     = $term_name . ' - ' . $default_title;
-  $specify        = ( is_category() ) ? esc_html__( 'categorized in', '_s' ) : esc_html__( 'tagged with', '_s' );
+  $specify        = ( is_category() ) ? esc_html__( 'categorized in', 'wds' ) : esc_html__( 'tagged with', 'wds' );
   $queried_object = get_queried_object();
   $card_url       = get_term_link( $queried_object );
   $card_type      = 'website';
 
   // Translators: get the term name.
-  $card_long_description = $card_description = sprintf( esc_html__( 'Posts %1$s %2$s.', '_s' ), $specify, $term_name );
+  $card_long_description = sprintf( esc_html__( 'Posts %1$s %2$s.', 'wds' ), $specify, $term_name );
+  $card_description      = $card_long_description;
  }
 
  // Search results.
@@ -245,7 +270,8 @@ function _s_add_og_tags() {
   $card_type   = 'website';
 
   // Translators: get the search term.
-  $card_long_description = $card_description = sprintf( esc_html__( 'Search results for %s.', '_s' ), $search_term );
+  $card_long_description = sprintf( esc_html__( 'Search results for %s.', 'wds' ), $search_term );
+  $card_description      = $card_long_description;
  }
 
  if ( is_home() ) {
@@ -284,14 +310,16 @@ function _s_add_og_tags() {
  <meta property="og:title" content="<?php echo esc_attr( $card_title ); ?>" />
  <meta property="og:description" content="<?php echo esc_attr( $card_description ); ?>" />
  <meta property="og:url" content="<?php echo esc_url( $card_url ); ?>" />
- <meta property="og:image" content="<?php echo esc_url( $card_image ); ?>" />
+ <?php if ( $card_image ) : ?>
+  <meta property="og:image" content="<?php echo esc_url( $card_image ); ?>" />
+ <?php endif; ?>
  <meta property="og:site_name" content="<?php echo esc_attr( $default_title ); ?>" />
  <meta property="og:type" content="<?php echo esc_attr( $card_type ); ?>" />
  <meta name="description" content="<?php echo esc_attr( $card_long_description ); ?>" />
  <?php
 }
-add_action( 'wp_head', '_s_add_og_tags' );
-?>
+
+add_action( 'wp_head', __NAMESPACE__ . '\add_og_tags' );
 ```
 
 **Output:**
@@ -310,110 +338,33 @@ add_action( 'wp_head', '_s_add_og_tags' );
 
 ## Remove Archive Title Defaults
 
-`_s_remove_archive_title_prefix`
+`remove_archive_title_prefix`
 
 Removes or Adjusts the prefix on category archive page titles.
 
 **Usage:**
-`add_filter( 'get_the_archive_title', '_s_remove_archive_title_prefix' );`
+`add_filter( 'get_the_archive_title', __NAMESPACE__ . '\remove_archive_title_prefix' );`
 
 **Output:**
 Archive or Category title as archive name with no suffix.
 
 ## Remove Empty `p` Tags From Gutenberg
 
-`_s_remove_empty_p_tags_from_content`
+`remove_empty_p_tags_from_content`
 
 Disables wpautop to remove empty p tags in rendered Gutenberg blocks.
 
 **Usage:**
 
 ``` php
-function _s_remove_empty_p_tags_from_content( $content ) {
-
+function disable_wpautop_for_gutenberg() {
  // If we have blocks in place, don't add wpautop.
- if ( has_blocks() ) {
-  return $content;
+ if ( has_filter( 'the_content', 'wpautop' ) && has_blocks() ) {
+  remove_filter( 'the_content', 'wpautop' );
  }
-
- return wpautop( $content );
 }
-remove_filter( 'the_content', 'wpautop' );
-add_filter( 'the_content', '_s_remove_empty_p_tags_from_content' );
-```
 
-**Location:** `/inc/hooks.php`
-
-## Add Chrome Lazy Loading
-
-`_s_add_chrome_lazy_loading_to_images`
-
-Adds support for lazy loading images in Chrome.
-
-**Usage:**
-
-``` php
-function _s_add_chrome_lazy_loading_to_images( $attr ) {
-
- $attr['loading'] = 'lazy';
-
- return $attr;
-}
-add_filter( 'wp_get_attachment_image_attributes', '_s_add_chrome_lazy_loading_to_images' );
-```
-
-**Location:** `/inc/hooks.php`
-
-## Add Lazy Loading Image Attribute Support
-
-`_s_allow_img_attributes`
-
-Adds `loading` as a supported tag when adding images to content to support lazy loading.
-
-**Usage:**
-
-``` php
-function _s_allow_img_attributes( $allowedposttags ) {
-
- $allowedposttags['img'] = array(
-  'loading' => true,
-  'width'   => true,
-  'height'  => true,
-  'src'     => true,
-  'class'   => true,
-  'srcset'  => true,
-  'alt'     => true,
-  'title'   => true,
- );
-
- return $allowedposttags;
-}
-add_filter( 'wp_kses_allowed_html', '_s_allow_img_attributes', 1 );
-```
-
-**Location:** `/inc/hooks.php`
-
-## Add Lazy Loading To Image Block
-
-`_s_add_lazy_loading_to_image_block`
-
-Filters the output of blocks to add Chrome native lazy loading.
-
-**Usage:**
-
-``` php
-function _s_add_lazy_loading_to_image_block( $block_content, $block ) {
-
- // We only want to filter core blocks here, because our custom blocks are handled differently.
- if ( $block['blockName'] && strpos( $block['blockName'], 'core/' ) === false ) {
-  return $block_content;
- }
-
- $block_content = str_replace( '<img', '<img loading="lazy"', $block_content );
-
- return $block_content;
-}
-add_filter( 'render_block', '_s_add_lazy_loading_to_image_block', 10, 2 );
+add_filter( 'init', __NAMESPACE__ . '\disable_wpautop_for_gutenberg', 9 );
 ```
 
 **Location:** `/inc/hooks.php`
