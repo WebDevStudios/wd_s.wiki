@@ -36,136 +36,9 @@ function add_defer_attribute( $tag, $handle ) {
 add_filter( 'script_loader_tag', __NAMESPACE__ . '\add_defer_attribute', 10, 2 );
 ```
 
-## Flush Categorized Blog Transient
-
-`category_transient_flusher`
-
-Flush out the transients used in _s_categorized_blog.
-
-**Usage:**
-`<?php add_action( 'save_post', __NAMESPACE__ . '\category_transient_flusher' ); ?>`
-`<?php add_action( 'delete_category', __NAMESPACE__ . '\category_transient_flusher' ); ?>`
-
-**Output:** No output. By hooking into `save_post` or `delete_category`, we are assured that the transient is flushed each time a post is saved or a category deleted.
-
 **Location:** `/inc/hooks.php`
 
-## Custom Read More Link
-
-`content_more_link`
-
-Customize "Read More" string on <!-- more --> with the_content();
-
-**Usage:**
-
-``` php
-function content_more_link() {
- return ' <a class="more-link" href="' . get_permalink() . '">' . esc_html__( 'Read More', '_s' ) . '...</a>';
-}
-add_filter( 'the_content_more_link', __NAMESPACE__ . '\content_more_link' );
-```
-
-**Output:** `<a class="more-link" href="http://wdunderscores.dev/2013/03/15/more-tag/">Read More…</a>`
-
-**Location:** `/inc/hooks.php`
-
-## Custom Excerpt More Output
-
-`excerpt_more`
-
-Customize the [...] on `the_excerpt()`
-
-**Usage:**
-
-``` php
-function excerpt_more( $more ) {
- return sprintf( ' <a class="more-link" href="%1$s">%2$s</a>', get_permalink( get_the_ID() ), esc_html__( 'Read more...', '_s' ) );
-}
-add_filter( 'excerpt_more',  __NAMESPACE__ . '\excerpt_more' );
-```
-
-**Output:** `<a class="more-link" href="http://wdunderscores.dev/2013/01/11/markup-and-formatting/">Read more…</a>`
-
-**Location:** `/inc/hooks.php`
-
-## Filter Content Output
-
-`get_the_content`
-
-Filters WYSIWYG content with the_content filter.
-
-**Usage:**
-
-``` php
-function get_the_content( $content ) {
- return ! empty( $content ) ? $content : false;
-}
-
-add_filter( 'the_content', __NAMESPACE__ . '\get_the_content', 20 );
-```
-
-**Location:** `/inc/hooks.php`
-
-## Add SVG Support
-
-`custom_mime_types`
-
-Add custom mime types to allow for uploading SVG images.
-
-**Usage:**
-
-``` php
-function custom_mime_types( $mimes ) {
- $mimes['svg']  = 'image/svg+xml';
- $mimes['svgz'] = 'image/svg+xml';
-
- return $mimes;
-}
-
-add_filter( 'upload_mimes', __NAMESPACE__ . '\custom_mime_types' );;
-```
-
-**Location:** `/inc/hooks.php`
-
-## Add SVG Icons
-
-`include_svg_icons`
-
-Adds SVG definitions to the footer so they can be displayed via our SVG template tag.
-
-**Usage:**
-
-``` php
-function include_svg_icons() {
- // Define SVG sprite file.
- $svg_icons = get_template_directory() . '/build/images/icons/sprite.svg';
-
- // If it exists, include it.
- if ( file_exists( $svg_icons ) ) {
-  echo '<div class="svg-sprite-wrapper">';
-  require_once $svg_icons;
-  echo '</div>';
- }
-}
-
-add_action( 'wp_footer', __NAMESPACE__ . '\include_svg_icons', 9999 );
-```
-
-**Location:** `/inc/hooks.php`
-
-## Get Header Scripts
-
-`display_customizer_header_scripts`
-
-Get scripts from customizer field to output in the header. More info in the [Customizer Wiki](https://github.com/WebDevStudios/wd_s/wiki/Customizer).
-
-## Get Footer Scripts
-
-`display_customizer_footer_scripts`
-
-Get scripts from customizer field to output in the footer. More info in the [Customizer Wiki](https://github.com/WebDevStudios/wd_s/wiki/Customizer).
-
-## OG Meta Tags
+## Adds OG Meta Tags
 
 `add_og_tags`
 
@@ -335,6 +208,135 @@ add_action( 'wp_head', __NAMESPACE__ . '\add_og_tags' );
 ```
 
 **Location:** `/inc/hooks.php`
+
+## Flush Categorized Blog Transient
+
+`category_transient_flusher`
+
+Flush out the transients used in _s_categorized_blog.
+
+**Usage:**
+`<?php add_action( 'save_post', __NAMESPACE__ . '\category_transient_flusher' ); ?>`
+`<?php add_action( 'delete_category', __NAMESPACE__ . '\category_transient_flusher' ); ?>`
+
+**Output:** No output. By hooking into `save_post` or `delete_category`, we are assured that the transient is flushed each time a post is saved or a category deleted.
+
+**Location:** `/inc/hooks.php`
+
+## Custom Read More Link
+
+`content_more_link`
+
+Customize "Read More" string on <!-- more --> with the_content();
+
+**Usage:**
+
+``` php
+function content_more_link() {
+ return ' <a class="more-link" href="' . get_permalink() . '">' . esc_html__( 'Read More', '_s' ) . '...</a>';
+}
+add_filter( 'the_content_more_link', __NAMESPACE__ . '\content_more_link' );
+```
+
+**Output:** `<a class="more-link" href="http://wdunderscores.dev/2013/03/15/more-tag/">Read More…</a>`
+
+**Location:** `/inc/hooks.php`
+
+## Custom Excerpt More Output
+
+`excerpt_more`
+
+Customize the [...] on `the_excerpt()`
+
+**Usage:**
+
+``` php
+function excerpt_more( $more ) {
+ return sprintf( ' <a class="more-link" href="%1$s">%2$s</a>', get_permalink( get_the_ID() ), esc_html__( 'Read more...', '_s' ) );
+}
+add_filter( 'excerpt_more',  __NAMESPACE__ . '\excerpt_more' );
+```
+
+**Output:** `<a class="more-link" href="http://wdunderscores.dev/2013/01/11/markup-and-formatting/">Read more…</a>`
+
+**Location:** `/inc/hooks.php`
+
+## Filter Content Output
+
+`get_the_content`
+
+Filters WYSIWYG content with the_content filter.
+
+**Usage:**
+
+``` php
+function get_the_content( $content ) {
+ return ! empty( $content ) ? $content : false;
+}
+
+add_filter( 'the_content', __NAMESPACE__ . '\get_the_content', 20 );
+```
+
+**Location:** `/inc/hooks.php`
+
+## Add SVG Support
+
+`custom_mime_types`
+
+Add custom mime types to allow for uploading SVG images.
+
+**Usage:**
+
+``` php
+function custom_mime_types( $mimes ) {
+ $mimes['svg']  = 'image/svg+xml';
+ $mimes['svgz'] = 'image/svg+xml';
+
+ return $mimes;
+}
+
+add_filter( 'upload_mimes', __NAMESPACE__ . '\custom_mime_types' );;
+```
+
+**Location:** `/inc/hooks.php`
+
+## Add SVG Icons
+
+`include_svg_icons`
+
+Adds SVG definitions to the footer so they can be displayed via our SVG template tag.
+
+**Usage:**
+
+``` php
+function include_svg_icons() {
+ // Define SVG sprite file.
+ $svg_icons = get_template_directory() . '/build/images/icons/sprite.svg';
+
+ // If it exists, include it.
+ if ( file_exists( $svg_icons ) ) {
+  echo '<div class="svg-sprite-wrapper">';
+  require_once $svg_icons;
+  echo '</div>';
+ }
+}
+
+add_action( 'wp_footer', __NAMESPACE__ . '\include_svg_icons', 9999 );
+```
+
+**Location:** `/inc/hooks.php`
+
+## Get Header Scripts
+
+`display_customizer_header_scripts`
+
+Get scripts from customizer field to output in the header. More info in the [Customizer Wiki](https://github.com/WebDevStudios/wd_s/wiki/Customizer).
+
+## Get Footer Scripts
+
+`display_customizer_footer_scripts`
+
+Get scripts from customizer field to output in the footer. More info in the [Customizer Wiki](https://github.com/WebDevStudios/wd_s/wiki/Customizer).
 
 ## Remove Archive Title Defaults
 
