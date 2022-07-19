@@ -30,9 +30,13 @@ If you want to keep it simple, head over to [https://wdunderscores.com](https://
 You'll need to change all instances of the name: `wd_s`.
 
 - Search for: `@package wd_s` and replace with: `@package project_name` to capture the package name
+- Update `"WebDevStudios\wd_s,wd_s"` to: `"CompanyName\project_name,project_name"` (with double quotes) in phpcs.xml.dist
 - Search for: `WebDevStudios\wd_s` and replace with: `CompanyName\project_name` to capture the namespaces
+- Update `"webdevstudios/wd_s"` to `"companyname/project_name"` (with double quotes) in composer.json
 - Search for: `, 'wd_s'` and replace with: `, 'project_name'` (inside backticks) to capture the text domain
 - Update `Text Domain: wd_s` to: `Text Domain: project_name` in style.css
+- Update `"wd_s"` to: `"project_name"` (with double quotes) in phpcs.xml.dist and package.json
+- Update `'wd_s'` to: `'project_name'` (with single quotes) in inc/setup/setup.php
 - Search for: `wd_s_` and replace with: `project_name_` to capture all the function names
 - Search for: `'wd_s-` and replace with: `'project_name-` to capture prefixed handles
 - Search for `wd_s.pot` and replace with: `project_name.pot` to capture translation files
