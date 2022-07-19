@@ -36,7 +36,7 @@ You'll need to change all instances of the name: `wd_s`.
 - Search for: `wd_s_` and replace with: `project_name_` to capture all the function names
 - Search for: `'wd_s-` and replace with: `'project_name-` to capture prefixed handles
 - Search for `wd_s.pot` and replace with: `project_name.pot` to capture translation files
-- Search for `wdunderscores.test` and replace with: `project_name.dev` to match your local development URL
+- Search for `wdunderscores.test` and replace with: `project_name.test` to match your local development URL
 - Edit the theme information in the header of style.scss to meet your needs
 
 ## wd_s Folder Restructuring
