@@ -19,17 +19,17 @@ What lives here now?
 
 ### Enqueue Critical CSS
 
-In `/inc/scripts.php`, Critical CSS is loaded as such:
+In `/inc/setup/critical-css.php`, Critical CSS is loaded as such:
 
 ```php
-function _s_critical_css() {
+function critical_css() {
 	?>
 	<style>
 		<?php include get_stylesheet_directory() . '/build/critical.css'; ?>
 	</style>
 	<?php
 }
-add_action( 'wp_head', '_s_critical_css', 1 );
+add_action( 'wp_head', __NAMESPACE__ . '\critical_css', 1 );
 ```
 
 With this, Critical CSS is dumped inline into the `head` of your site. When running `start` or `watch`, these styles will not be minified. When `build` is run, the styles will be minified.
