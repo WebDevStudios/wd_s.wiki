@@ -31,6 +31,7 @@ You'll need to change all instances of the name: `wd_s`.
 
 - Search for: `, 'wd_s'` and replace with: `, 'project-name'` (inside single quotations) to capture the text domain
 - Update `Text Domain: wd_s` to: `Text Domain: project-name` in style.css
+- Search for: `wd_s_` and replace with: `project-name_` to capture all the function names
 - Search for: `'wd_s-` and replace with: `'project-name-` to capture prefixed handles
 - Search for `wd_s.pot` and replace with: `project-name.pot` to capture translation files
 - Search for `wdunderscores.test` and replace with: `project-name.dev` to match your local development URL
