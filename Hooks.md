@@ -10,7 +10,7 @@ wd_s offers a handful of hooks and filters to tap into and customize WordPress f
 **Output:**
 Adds class names to the `<body>` tag based on the location, template type, or browser type.
 
-**Location:** `/inc/hooks.php`
+**Location:** `/inc/hooks/body-classes.php`
 
 ## Adds Defer Attribute
 
@@ -207,13 +207,13 @@ add_action( 'wp_head', __NAMESPACE__ . '\add_og_tags' );
 <meta name="description" content="This post should display a featured image, if the theme supports it. Non-square images can provide some unique styling issues. This post tests a vertical featured image." />
 ```
 
-**Location:** `/inc/hooks.php`
+**Location:** `/inc/hooks/add-og-tags.php`
 
 ## Flush Categorized Blog Transient
 
 `category_transient_flusher`
 
-Flush out the transients used in _s_categorized_blog.
+Flush out the transients used in wd_s_categorized_blog.
 
 **Usage:**
 `<?php add_action( 'save_post', __NAMESPACE__ . '\category_transient_flusher' ); ?>`
@@ -221,7 +221,7 @@ Flush out the transients used in _s_categorized_blog.
 
 **Output:** No output. By hooking into `save_post` or `delete_category`, we are assured that the transient is flushed each time a post is saved or a category deleted.
 
-**Location:** `/inc/hooks.php`
+**Location:** `/inc/hooks/category-transient-flusher.php`
 
 ## Custom Read More Link
 
@@ -240,7 +240,7 @@ add_filter( 'the_content_more_link', __NAMESPACE__ . '\content_more_link' );
 
 **Output:** `<a class="more-link" href="http://wdunderscores.dev/2013/03/15/more-tag/">Read More…</a>`
 
-**Location:** `/inc/hooks.php`
+**Location:** `/inc/hooks/content-more-link.php`
 
 ## Custom Excerpt More Output
 
@@ -259,25 +259,25 @@ add_filter( 'excerpt_more',  __NAMESPACE__ . '\excerpt_more' );
 
 **Output:** `<a class="more-link" href="http://wdunderscores.dev/2013/01/11/markup-and-formatting/">Read more…</a>`
 
-**Location:** `/inc/hooks.php`
+**Location:** `/inc/hooks/excerpt-more.php`
 
 ## Filter Content Output
 
-`get_the_content`
+`get_post_content`
 
 Filters WYSIWYG content with the_content filter.
 
 **Usage:**
 
 ``` php
-function get_the_content( $content ) {
+function get_post_content( $content ) {
  return ! empty( $content ) ? $content : false;
 }
 
-add_filter( 'the_content', __NAMESPACE__ . '\get_the_content', 20 );
+add_filter( 'the_content', __NAMESPACE__ . '\get_post_content', 20 );
 ```
 
-**Location:** `/inc/hooks.php`
+**Location:** `/inc/hooks/get-post-content.php`
 
 ## Add SVG Support
 
@@ -298,7 +298,7 @@ function custom_mime_types( $mimes ) {
 add_filter( 'upload_mimes', __NAMESPACE__ . '\custom_mime_types' );;
 ```
 
-**Location:** `/inc/hooks.php`
+**Location:** `/inc/hooks/custom-mime-types.php`
 
 ## Add SVG Icons
 
@@ -324,13 +324,15 @@ function include_svg_icons() {
 add_action( 'wp_footer', __NAMESPACE__ . '\include_svg_icons', 9999 );
 ```
 
-**Location:** `/inc/hooks.php`
+**Location:** `/inc/hooks/include-svg-icons.php`
 
 ## Get Header Scripts
 
-`display_customizer_header_scripts`
+`print_customizer_header_scripts`
 
 Get scripts from customizer field to output in the header. More info in the [Customizer Wiki](https://github.com/WebDevStudios/wd_s/wiki/Customizer).
+
+**Location:** `/inc/hooks/print-customizer-header-scripts.php`
 
 ## Get Footer Scripts
 
@@ -338,7 +340,9 @@ Get scripts from customizer field to output in the header. More info in the [Cus
 
 Get scripts from customizer field to output in the footer. More info in the [Customizer Wiki](https://github.com/WebDevStudios/wd_s/wiki/Customizer).
 
-## Remove Archive Title Defaults
+**Location:** `/inc/hooks/print-customizer-footer-scripts.php`
+
+## Remove Archive Title Prefix
 
 `remove_archive_title_prefix`
 
@@ -350,9 +354,11 @@ Removes or Adjusts the prefix on category archive page titles.
 **Output:**
 Archive or Category title as archive name with no suffix.
 
+**Location:** `/inc/hooks/remove-archive-title-prefix.php`
+
 ## Remove Empty `p` Tags From Gutenberg
 
-`remove_empty_p_tags_from_content`
+`disable_wpautop_for_gutenberg`
 
 Disables wpautop to remove empty p tags in rendered Gutenberg blocks.
 
@@ -369,4 +375,4 @@ function disable_wpautop_for_gutenberg() {
 add_filter( 'init', __NAMESPACE__ . '\disable_wpautop_for_gutenberg', 9 );
 ```
 
-**Location:** `/inc/hooks.php`
+**Location:** `/inc/hooks/disable-wpautop-for-gutenberg.php`
