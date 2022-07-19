@@ -14,29 +14,84 @@ Looking to use some of our Advanced Custom Fields Gutenberg Blocks? It's also ea
 
 ## Getting Started
 
+<!--
 ### Quick Start
 
 If you want to keep it simple, head over to [https://wdunderscores.com](https://wdunderscores.com) and generate your `wd_s` based theme from there. You just input the name of the theme you want to create, click the "Generate" button, and you get your ready-to-awesomize starter theme.
 
-### Advanced
+### Advanced -->
 
-If you want to set me up manually:
+<!-- If you want to set me up manually: -->
 
 1. [Download](https://github.com/WebDevStudios/wd_s/archive/main.zip) and extract the zip into your `wp-content/themes` directory and rename `wd_s-main` to fit your needs.
 
 2. Find & Replace
 
-You'll need to change all instances of the names: `_s`.
+You'll need to change all instances of the name: `wd_s`.
 
-- Search for: `'_s'` and replace with: `'project-name'` (inside single quotations) to capture the text domain
-- Search for: `"_s"` and replace with: `"project-name"` (inside double quotations) to capture the text domain
-- Search for: `_s_` and replace with: `project-name_` to capture all the function names
-- Search for: `Text Domain: _s` and replace with: `Text Domain: project-name` in style.css
-- Search for (and include the leading space): <code>&nbsp;\_s</code> and replace with: <code>&nbsp;Project Name</code> (with a space before it) to capture DocBlocks
-- Search for: `_s-` and replace with: `project-name-` to capture prefixed handles
-- Search for `_s.pot` and replace with: `project-name.pot` to capture translation files
-- Search for `_s.com` and replace with: `project-name.dev` to match your local development URL
+- Search for: `@package wd_s` and replace with: `@package project-name` to capture the package name
+- Search for: `WebDevStudios\wd_s` and replace with: `CompanyName\project-name` to capture the namespaces
+- Search for: `, 'wd_s'` and replace with: `, 'project-name'` (inside backticks) to capture the text domain
+- Update `Text Domain: wd_s` to: `Text Domain: project-name` in style.css
+- Search for: `wd_s_` and replace with: `project-name_` to capture all the function names
+- Search for: `'wd_s-` and replace with: `'project-name-` to capture prefixed handles
+- Search for `wd_s.pot` and replace with: `project-name.pot` to capture translation files
+- Search for `wdunderscores.test` and replace with: `project-name.dev` to match your local development URL
 - Edit the theme information in the header of style.scss to meet your needs
+
+## wd_s Folder Restructuring
+
+If you've used wd_s in the past, you may notice that some things have changed; all the functions can now be found inside organized folders inside the `/inc` folder.
+
+wd_s still works as it did previously, with all of the same functions available to you. However, most files inside the newly organized folders contain only a single function. This improves the clarity on what each function's purpose is, as well as avoids merge conflicts if you have a team working on a project using this theme.
+
+### Adding New Functions
+
+To add a new function to wd_s, simply decide where it makes most sense for it to be placed.
+
+Is it a hook? The `/inc/hooks` folder makes sense. A general function? It probably should go into `/inc/functions`. Feel free to add new folders as you see fit for organizational purposes.
+
+New functions added as files will automagically be available to the theme. However, remember to correctly add the Theme's namespace to be able to use your new function in your template files (see below).
+
+### Function Naming Conventions
+
+We have updated the function names across the board to be more descriptive of that function's purpose. This allows you to more easily scan the list of files inside a folder and know what you're able to do.
+
+If you're `get`ting a value (ie: expecting a return), we've named the function (and file) appropriately: `get_trimmed_title()` & `get-trimmed-title.php`.
+
+If you're displaying something, we've used the term `print`: `print_post_author()` & `print-post-author.php`.
+
+The goal was to use action words where possible to indicate what the function was doing, ie: `get`, `print`, `disable`, `include`, etc.
+
+## Namespacing
+
+### The Fine Print
+
+We've moved away from function prefixing (`_s_` or `_wd_s_`) as a means to avoid function naming collions and have adopted a more modern approach. You can find more information (Highly recommended reading) about PHP namespaces at Sal Ferrarello's blog [here](https://salferrarello.com/php-namespaces/) and [here](https://salferrarello.com/wordpress-hooks-and-php-namespaces/).
+
+If you've used PHP Namespaces in the past, you know what to do. If they're new to you, read more below.
+
+### How to add a new function to wd_s
+
+As mentioned above, create a new file inside a folder in the `/inc` directory with a descriptive name, then add your function to that file.
+
+Above the function, add the namespace declaration: `namespace WebDevStudios\wd_s;` (or whatever you have customized it to).
+
+If you're adding an action or a filter, add the `__NAMESPACE__` constant to the `add_action` or `add_filter` method: `add_action( 'wp_footer', __NAMESPACE__ . '\print_customizer_footer_scripts', 999 );`
+
+**Note:** Make sure you have a `\` before the function name!
+
+That's it! Your function is now available to use in a template part.
+
+### Calling a Namespaced function inside a template part
+
+There is more than one way to do this (See Sal Ferrarello's blog post above), but we are using the `Use` method.
+
+When calling a function inside a template part, ie: `print_global_scaffolding_section()`, make sure you have added the "use namespace" call at the top of that template part:
+
+`use function WebDevStudios\wd_s\print_global_scaffolding_section;`
+
+And you're done! Your newly-added function has now been called inside your file.
 
 ## Installation
 
