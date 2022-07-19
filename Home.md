@@ -29,6 +29,8 @@ If you want to keep it simple, head over to [https://wdunderscores.com](https://
 
 You'll need to change all instances of the name: `wd_s`.
 
+- Search for: `@package wd_s` and replace with: `@package project-name` to capture the package name
+- Search for: `WebDevStudios\wd_s` and replace with: `CompanyName\project-name` to capture the namespaces
 - Search for: `, 'wd_s'` and replace with: `, 'project-name'` (inside single quotations) to capture the text domain
 - Update `Text Domain: wd_s` to: `Text Domain: project-name` in style.css
 - Search for: `wd_s_` and replace with: `project-name_` to capture all the function names
