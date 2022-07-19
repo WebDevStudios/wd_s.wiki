@@ -15,11 +15,11 @@ Prints HTML with the post date for the current post.
 ```html
 <span class="posted-on">
   Posted on
-  <a href="http://wdunderscores.test/hello-world/" rel="bookmark"
-    ><time class="entry-date published" datetime="2021-10-12T16:27:10+00:00"
-      >October 12, 2021</time
-    ></a
-  >
+  <a href="http://wdunderscores.test/hello-world/" rel="bookmark">
+    <time class="entry-date published" datetime="2021-10-12T16:27:10+00:00">
+      October 12, 2021
+    </time>
+  </a>
 </span>
 ```
 
@@ -57,26 +57,27 @@ Prints HTML with meta information for the categories, tags and comments.
 **Output:**
 
 ```html
-<span class="cat-links"
-  >Posted in
-  <a href="http://wdunderscores.dev/category/sticky/" rel="category tag"
-    >Sticky</a
-  ></span
->
+<span class="cat-links">
+  Posted in
+  <a href="http://wdunderscores.dev/category/sticky/" rel="category tag">
+    Sticky
+  </a>
+</span>
 
-<span class="comments-link"
-  ><a href="http://wdunderscores.dev/2013/01/07/sticky/#respond"
-    >Leave a comment</a
-  ></span
->
+<span class="comments-link">
+  <a href="http://wdunderscores.dev/2013/01/07/sticky/#respond">
+    Leave a comment
+  </a>
+</span>
 
-<span class="edit-link"
-  ><a
+<span class="edit-link">
+  <a
     class="post-edit-link"
     href="http://wdunderscores.dev/wp-admin/post.php?post=1241&amp;action=edit"
-    >Edit <span class="screen-reader-text">"Sticky"</span></a
-  ></span
->
+    >
+    Edit <span class="screen-reader-text">"Sticky"</span>
+  </a>
+</span>
 ```
 
 **Location:** `/inc/template-tags/print-entry-footer.php`
@@ -161,15 +162,17 @@ print_svg( [
 
 **Location:** `/inc/template-tags/print-svg.php`
 
-`_s_display_copyright_text`
+## Copyright Text (via Customizer)
 
-Echo the copyright text saved in the Customizer.
+`print-copyright-text`
 
-**Usage:** `<?php _s_display_copyright_text(); ?>`
+Echo the copyright text saved in the [customizer](https://github.com/WebDevStudios/wd_s/wiki/Customizer).
+
+**Usage:** `<?php print-copyright-text(); ?>`
 
 **Output:** `<span class="copyright-text">This is some <strong>very important</strong> copyright text and it contains <a href="http://www.webdevstudios.com" title="a link to another site">a link!</a></span>`
 
-**Location:** `/inc/template-tags.php`
+**Location:** `/inc/template-tags/print-copyright-text.php`
 
 ## Display Social Links (via Customizer)
 
@@ -260,7 +263,7 @@ The template tag accepts an array of arguments to customize the markup and funct
 **Output:**
 
 ```html
-<nav class="pagination-container">
+<nav class="container pagination-container" aria-label="numeric pagination">
   <span aria-current="page" class="page-numbers current">1</span>
 
   <a class="page-numbers" href="https://wdunderscores.test/blog/page/2/">2</a>
@@ -269,9 +272,7 @@ The template tag accepts an array of arguments to customize the markup and funct
 
   <a class="page-numbers" href="https://wdunderscores.test/blog/page/4/">4</a>
 
-  <a class="next page-numbers" href="https://wdunderscores.test/blog/page/2/"
-    >»</a
-  >
+  <a class="next page-numbers" href="https://wdunderscores.test/blog/page/2/">»</a>
 </nav>
 ```
 
@@ -281,30 +282,21 @@ The template tag accepts an array of arguments to customize the markup and funct
 
 `print_mobile_menu`
 
-This displays the mobile off-canvas menu. Called in the [footer.php](https://github.com/WebDevStudios/wd_s/blob/master/footer.php#L27) partial. It does not accept any external arguments and has a set of default menu arguments.
+This displays the mobile off-canvas menu. Called in the [footer.php](https://github.com/WebDevStudios/wd_s/blob/master/footer.php#L42) partial. It does not accept any external arguments and has a set of default menu arguments.
 
 **Defaults:**
 
 ```php
-
 $mobile_args = array(
-
-'theme_location' => $menu_location,
-
-'container' => 'div',
-
-'container_class' => 'off-canvas-content',
-
-'container_id' => '',
-
-'menu_id' => 'site-mobile-menu',
-
-'menu_class' => 'mobile-menu',
-
-'fallback_cb' => false,
-
+  'theme_location'  => $menu_location,
+  'container'       => 'div',
+  'container_class' => 'off-canvas-content',
+  'container_id'    => '',
+  'menu_id'         => 'site-mobile-menu',
+  'menu_class'      => 'mobile-menu',
+  'fallback_cb'     => false,
+  'items_wrap'      => '<ul id="%1$s" class="%2$s">%3$s</ul>',
 );
-
 ```
 
 The menu will not display unless a primary or mobile menu is set in the admin. If the primary is set, but not the mobile, it will display the primary navigation menu items. If the mobile menu is assigned, that will be displayed.
@@ -316,20 +308,10 @@ The menu will not display unless a primary or mobile menu is set in the admin. I
 ```html
 <div class="off-canvas-screen"></div>
 
-<nav class="off-canvas-container" aria-hidden="true">
-  <button
-    type="button"
-    class="off-canvas-close"
-    aria-label="<?php esc_html_e( 'Close Menu', '_s' ); ?>"
-  >
-    <span class="close"></span>
-  </button>
-
+<nav class="off-canvas-container" aria-label="Mobile Menu" aria-hidden="true" tabindex="-1">
   <div class="off-canvas-content">
     <ul id="site-mobile-menu" class="mobile-menu">
-      <li
-        class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1"
-      >
+      <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1">
         <a href="#">Menu Item</a>
       </li>
     </ul>
@@ -337,6 +319,18 @@ The menu will not display unless a primary or mobile menu is set in the admin. I
 </nav>
 ```
 
-Styles are located in [\_mobile-navigation.scss](https://github.com/WebDevStudios/wd_s/blob/master/assets/sass/modules/navigation/_mobile-navigation.scss).
+Styles are located in [\_mobile-menus.scss](https://github.com/WebDevStudios/wd_s/blob/master/assets/sass/critical/_mobile-menus.scss).
 
 **Location:** `/inc/template-tags/print-mobile-menu.php`
+
+## Print Comments
+
+`print_comments`
+
+Displays the comments section if the count is more than 0
+
+**Usage:** `<?php print_comments(); ?>`
+
+**Output:** Displays the contents of the `comments.php` template
+
+**Location:** `/inc/template-tags/print-comments.php`
