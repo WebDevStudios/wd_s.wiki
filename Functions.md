@@ -1,4 +1,4 @@
-Not a hook or a filter? Not a template tag used to output something directly in a template or template part? Then you've come to the right place! Our `/inc/extras.php` file provides functions that act independently of the theme templates.
+Not a hook or a filter? Not a template tag used to output something directly in a template or template part? Then you've come to the right place! Our `/inc/functions/` directory provides functions that act independently of the theme templates.
 
 ## Is Blog Categorized?
 
@@ -36,7 +36,7 @@ Get an attachment ID from its URL.
 
 `get_svg`
 
-Outputted by the `print_svg` function (inside `inc/template-tags`) and accepts the same args as above.
+Outputted by the `print_svg` function (inside `inc/template-tags/print-svg.php`) and accepts the same args that function.
 
 **Usage:**
 
@@ -75,3 +75,62 @@ get_svg( array(
 ```
 
 **Location:** `/inc/functions/get-svg.php`
+
+## Get Custom Logo URL
+
+`get_custom_logo_url`
+
+Get the URL of the custom logo uploaded, if one exists.
+
+**Usage:**
+
+```php
+if ( get_custom_logo_url() ) {
+  // do something
+}
+```
+
+**Output:** Returns the custom logo url if it exists, otherwise returns `false`
+
+**Location:** `/inc/functions/get-custom-logo-url.php`
+
+## Get Trimmed Excerpt
+
+`get_trimmed_excerpt`
+
+Limit the excerpt length
+
+**Usage:**
+
+```php
+get_trimmed_excerpt( array(
+    'length' => 20,
+    'more'   => '...',
+    'post'   => '',
+  )
+);
+```
+
+**Output:** Returns the trimmed excerpt
+
+**Location:** `/inc/functions/get-trimmed-excerpt.php`
+
+## Get Trimmed Title
+
+`get_trimmed_title`
+
+Limit the title length
+
+**Usage:**
+
+```php
+get_trimmed_title( array(
+    'length' => 12,
+    'more'   => '...',
+  )
+);
+```
+
+**Output:** Returns the trimmed title
+
+**Location:** `/inc/functions/get-trimmed-title.php`
