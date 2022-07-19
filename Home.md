@@ -29,14 +29,14 @@ If you want to keep it simple, head over to [https://wdunderscores.com](https://
 
 You'll need to change all instances of the name: `wd_s`.
 
-- Search for: `@package wd_s` and replace with: `@package project-name` to capture the package name
-- Search for: `WebDevStudios\wd_s` and replace with: `CompanyName\project-name` to capture the namespaces
-- Search for: `, 'wd_s'` and replace with: `, 'project-name'` (inside backticks) to capture the text domain
-- Update `Text Domain: wd_s` to: `Text Domain: project-name` in style.css
-- Search for: `wd_s_` and replace with: `project-name_` to capture all the function names
-- Search for: `'wd_s-` and replace with: `'project-name-` to capture prefixed handles
-- Search for `wd_s.pot` and replace with: `project-name.pot` to capture translation files
-- Search for `wdunderscores.test` and replace with: `project-name.dev` to match your local development URL
+- Search for: `@package wd_s` and replace with: `@package project_name` to capture the package name
+- Search for: `WebDevStudios\wd_s` and replace with: `CompanyName\project_name` to capture the namespaces
+- Search for: `, 'wd_s'` and replace with: `, 'project_name'` (inside backticks) to capture the text domain
+- Update `Text Domain: wd_s` to: `Text Domain: project_name` in style.css
+- Search for: `wd_s_` and replace with: `project_name_` to capture all the function names
+- Search for: `'wd_s-` and replace with: `'project_name-` to capture prefixed handles
+- Search for `wd_s.pot` and replace with: `project_name.pot` to capture translation files
+- Search for `wdunderscores.test` and replace with: `project_name.dev` to match your local development URL
 - Edit the theme information in the header of style.scss to meet your needs
 
 ## wd_s Folder Restructuring
