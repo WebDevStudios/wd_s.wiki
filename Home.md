@@ -8,38 +8,39 @@ I also support [Selective Refresh](https://make.wordpress.org/core/2016/03/22/im
 
 Not to mention, I use [Browsersync](https://www.browsersync.io/) so you can watch your project update in real-time while you work.
 
-Looking to use some of our custom Gutenberg blocks? It's easy! Add the [WDS Blocks](https://github.com/WebDevStudios/wds-blocks) plugin for a quick starter including our Accordion and Carousel bloocks.
+Looking to use some of our custom Gutenberg blocks? It's easy! Add the [WDS Blocks](https://github.com/WebDevStudios/wds-blocks) plugin for a quick starter including our Accordion and Carousel blocks.
 
 Looking to use some of our Advanced Custom Fields Gutenberg Blocks? It's also easy! Add the [WDS ACF Blocks](https://github.com/WebDevStudios/wds-acf-blocks) plugin for a whole set of blocks built with ACF including: Accordion, Carousel, Call To Action, Fifty/Fifty, Hero, Recent Posts, and Related Posts.
 
 ## Getting Started
 
 ### Quick Start
+
 If you want to keep it simple, head over to [https://wdunderscores.com](https://wdunderscores.com) and generate your `wd_s` based theme from there. You just input the name of the theme you want to create, click the "Generate" button, and you get your ready-to-awesomize starter theme.
 
 ### Advanced
 
 If you want to set me up manually:
 
-1) [Download](https://github.com/WebDevStudios/wd_s/archive/main.zip) and extract the zip into your `wp-content/themes` directory and rename `wd_s-main` to fit your needs.
+1. [Download](https://github.com/WebDevStudios/wd_s/archive/main.zip) and extract the zip into your `wp-content/themes` directory and rename `wd_s-main` to fit your needs.
 
-2) Find & Replace
+2. Find & Replace
 
 You'll need to change all instances of the names: `_s`.
 
-* Search for: `'_s'` and replace with: `'project-name'` (inside single quotations) to capture the text domain
-* Search for: `"_s"` and replace with: `"project-name"` (inside double quotations) to capture the text domain
-* Search for: `_s_` and replace with: `project-name_` to capture all the function names
-* Search for: `Text Domain: _s` and replace with: `Text Domain: project-name` in style.css
-* Search for (and include the leading space): <code>&nbsp;_s</code> and replace with: <code>&nbsp;Project Name</code> (with a space before it) to capture DocBlocks
-* Search for: `_s-` and replace with: `project-name-` to capture prefixed handles
-* Search for `_s.pot` and replace with: `project-name.pot` to capture translation files
-* Search for `_s.com` and replace with: `project-name.dev` to match your local development URL
-* Edit the theme information in the header of style.scss to meet your needs
+- Search for: `'_s'` and replace with: `'project-name'` (inside single quotations) to capture the text domain
+- Search for: `"_s"` and replace with: `"project-name"` (inside double quotations) to capture the text domain
+- Search for: `_s_` and replace with: `project-name_` to capture all the function names
+- Search for: `Text Domain: _s` and replace with: `Text Domain: project-name` in style.css
+- Search for (and include the leading space): <code>&nbsp;\_s</code> and replace with: <code>&nbsp;Project Name</code> (with a space before it) to capture DocBlocks
+- Search for: `_s-` and replace with: `project-name-` to capture prefixed handles
+- Search for `_s.pot` and replace with: `project-name.pot` to capture translation files
+- Search for `_s.com` and replace with: `project-name.dev` to match your local development URL
+- Edit the theme information in the header of style.scss to meet your needs
 
 ## Installation
 
-1) From the command line, change directories to your new theme directory
+1. From the command line, change directories to your new theme directory
 
 ```bash
 cd /your-project/wordpress/wp-content/themes/your-theme
@@ -55,14 +56,13 @@ npm i --legacy-peer-deps
 
 From the command line, type any of the following to perform an action:
 
-Command | Action
-:- | :-
-`npm run watch` | Builds assets and starts Live Reload and Browsersync servers
-`npm run start` | Builds assets and starts Live Reload server
-`npm run build` | Builds production-ready assets for a deployment
-`npm run lint` | Check all CSS, JS, MD, and PHP files for errors
-`npm run format` | Fix all CSS, JS, MD, and PHP formatting errors automatically
-
+| Command          | Action                                                       |
+| :--------------- | :----------------------------------------------------------- |
+| `npm run watch`  | Builds assets and starts Live Reload and Browsersync servers |
+| `npm run start`  | Builds assets and starts Live Reload server                  |
+| `npm run build`  | Builds production-ready assets for a deployment              |
+| `npm run lint`   | Check all CSS, JS, MD, and PHP files for errors              |
+| `npm run format` | Fix all CSS, JS, MD, and PHP formatting errors automatically |
 
 ## Contributing and Support
 
