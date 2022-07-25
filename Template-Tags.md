@@ -141,7 +141,7 @@ get_svg( array(
 
 ## Return Trimmed Title
 
-`_s_get_the_title`
+`get_trimmed_title`
 
 Trim the title length. If the title length is trimmed, append the `more` value to the end of the title.
 
@@ -149,7 +149,7 @@ Trim the title length. If the title length is trimmed, append the `more` value t
 
 ``` php
 <?php
-echo _s_get_the_title( array(
+echo get_trimmed_title( array(
   'length' => 10,
   'more'   => '...',
  )
@@ -159,11 +159,11 @@ echo _s_get_the_title( array(
 
 **Output:** `If this were a long post title, it would cut...`
 
-**Location:** `/inc/template-tags.php`
+**Location:** `/inc/functions/get-trimmed-title.php`
 
-## Trim Excerpt Length
+## Get Trimmed Excerpt
 
-`get_excerpt`
+`get_trimmed_excerpt`
 
 Limit the excerpt length.
 
@@ -171,7 +171,7 @@ Limit the excerpt length.
 
 ``` php
 <?php
-echo get_excerpt( array(
+echo get_trimmed_excerpt( array(
   'length' => 10,
   'more'   => '...',
  )
