@@ -1,12 +1,12 @@
 wd_s comes with a modal out of the box. It is packaged with basic styles.
 
 To utilize the modal, you first need a modal trigger. This can be achieved with any type of actionable trigger, like a button:
-```
+```html
 <button class="modal-trigger" data-target="#modal-one">Launch Modal</button>
 ```
 
 The `data-target` value must correspond to the ID of an element on the same page. For instance, this div:
-```
+```html
 <div class="modal" id="modal-one" tabindex="-1" role="dialog" aria-labelledby="modal-title" aria-hidden="true">
     <div class="modal-dialog" role="document">
 
