@@ -59,13 +59,13 @@ Prints HTML with meta information for the categories, tags and comments.
 ```html
 <span class="cat-links">
   Posted in
-  <a href="http://wdunderscores.dev/category/sticky/" rel="category tag">
+  <a href="https://wdunderscores.test/category/sticky/" rel="category tag">
     Sticky
   </a>
 </span>
 
 <span class="comments-link">
-  <a href="http://wdunderscores.dev/2013/01/07/sticky/#respond">
+  <a href="https://wdunderscores.test/2013/01/07/sticky/#respond">
     Leave a comment
   </a>
 </span>
@@ -73,8 +73,8 @@ Prints HTML with meta information for the categories, tags and comments.
 <span class="edit-link">
   <a
     class="post-edit-link"
-    href="http://wdunderscores.dev/wp-admin/post.php?post=1241&amp;action=edit"
-    >
+    href="https://wdunderscores.test/wp-admin/post.php?post=1241&amp;action=edit"
+  >
     Edit <span class="screen-reader-text">"Sticky"</span>
   </a>
 </span>
@@ -272,7 +272,9 @@ The template tag accepts an array of arguments to customize the markup and funct
 
   <a class="page-numbers" href="https://wdunderscores.test/blog/page/4/">4</a>
 
-  <a class="next page-numbers" href="https://wdunderscores.test/blog/page/2/">»</a>
+  <a class="next page-numbers" href="https://wdunderscores.test/blog/page/2/"
+    >»</a
+  >
 </nav>
 ```
 
@@ -308,10 +310,17 @@ The menu will not display unless a primary or mobile menu is set in the admin. I
 ```html
 <div class="off-canvas-screen"></div>
 
-<nav class="off-canvas-container" aria-label="Mobile Menu" aria-hidden="true" tabindex="-1">
+<nav
+  class="off-canvas-container"
+  aria-label="Mobile Menu"
+  aria-hidden="true"
+  tabindex="-1"
+>
   <div class="off-canvas-content">
     <ul id="site-mobile-menu" class="mobile-menu">
-      <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1">
+      <li
+        class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1"
+      >
         <a href="#">Menu Item</a>
       </li>
     </ul>

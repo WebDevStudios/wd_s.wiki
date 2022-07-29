@@ -26,7 +26,7 @@ if ( get_categorized_blog() ) {
 
 Get an attachment ID from its URL.
 
-**Usage:** `<?php echo get_attachment_id_from_url( 'http://wdunderscores.dev/wp-content/uploads/2013/03/man-of-steel.jpg' ); ?>`
+**Usage:** `<?php echo get_attachment_id_from_url( 'https://wdunderscores.test/wp-content/uploads/2013/03/man-of-steel.jpg' ); ?>`
 
 **Output:** `1040`
 

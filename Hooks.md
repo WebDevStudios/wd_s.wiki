@@ -5,7 +5,7 @@ wd_s offers a handful of hooks and filters to tap into and customize WordPress f
 `body_classes`
 
 **Usage:**
-`add_filter( 'body_class',  __NAMESPACE__ . '\body_classes' );`
+`add_filter( 'body_class', __NAMESPACE__ . '\body_classes' );`
 
 **Output:**
 Adds class names to the `<body>` tag based on the location, template type, or browser type.
@@ -48,17 +48,17 @@ This hook first checks for Yoast and bails if it is active – we don't need to 
 
 If Yoast isn't active, we build our meta tags based on a set of conditions as we go:
 
-* Single posts and pages (but not the front page)
-* Category, Tag, and Custom Taxonomy archives
-* Search Results
-* Blog archive
-* Front page
-* Post Type archives
-* Media pages
+- Single posts and pages (but not the front page)
+- Category, Tag, and Custom Taxonomy archives
+- Search Results
+- Blog archive
+- Front page
+- Post Type archives
+- Media pages
 
 **Usage:**
 
-``` php
+```php
 <?php
 function add_og_tags() {
  // Bail if Yoast is installed, since it will handle things.
@@ -197,14 +197,26 @@ add_action( 'wp_head', __NAMESPACE__ . '\add_og_tags' );
 
 **Output:**
 
-``` html
+```html
 <meta property="og:title" content="Featured Image (Vertical) - wd_s" />
-<meta property="og:description" content="This post should display a featured image, if the theme supports it. Non-square images can provide some unique styling issues. This post tests a vertical featured image." />
-<meta property="og:url" content="https://wdunderscores.test/2013/03/15/featured-image-vertical/" />
-<meta property="og:image" content="https://wdunderscores.test/wp-content/uploads/2013/03/featured-image-vertical.jpg" />
+<meta
+  property="og:description"
+  content="This post should display a featured image, if the theme supports it. Non-square images can provide some unique styling issues. This post tests a vertical featured image."
+/>
+<meta
+  property="og:url"
+  content="https://wdunderscores.test/2013/03/15/featured-image-vertical/"
+/>
+<meta
+  property="og:image"
+  content="https://wdunderscores.test/wp-content/uploads/2013/03/featured-image-vertical.jpg"
+/>
 <meta property="og:site_name" content="wd_s" />
 <meta property="og:type" content="article" />
-<meta name="description" content="This post should display a featured image, if the theme supports it. Non-square images can provide some unique styling issues. This post tests a vertical featured image." />
+<meta
+  name="description"
+  content="This post should display a featured image, if the theme supports it. Non-square images can provide some unique styling issues. This post tests a vertical featured image."
+/>
 ```
 
 **Location:** `/inc/hooks/add-og-tags.php`
@@ -231,14 +243,14 @@ Customize "Read More" string on <!-- more --> with the_content();
 
 **Usage:**
 
-``` php
+```php
 function content_more_link() {
  return ' <a class="more-link" href="' . get_permalink() . '">' . esc_html__( 'Read More', '_s' ) . '...</a>';
 }
 add_filter( 'the_content_more_link', __NAMESPACE__ . '\content_more_link' );
 ```
 
-**Output:** `<a class="more-link" href="http://wdunderscores.dev/2013/03/15/more-tag/">Read More…</a>`
+**Output:** `<a class="more-link" href="https://wdunderscores.test/2013/03/15/more-tag/">Read More…</a>`
 
 **Location:** `/inc/hooks/content-more-link.php`
 
@@ -250,14 +262,14 @@ Customize the [...] on `the_excerpt()`
 
 **Usage:**
 
-``` php
+```php
 function excerpt_more( $more ) {
  return sprintf( ' <a class="more-link" href="%1$s">%2$s</a>', get_permalink( get_the_ID() ), esc_html__( 'Read more...', '_s' ) );
 }
 add_filter( 'excerpt_more',  __NAMESPACE__ . '\excerpt_more' );
 ```
 
-**Output:** `<a class="more-link" href="http://wdunderscores.dev/2013/01/11/markup-and-formatting/">Read more…</a>`
+**Output:** `<a class="more-link" href="https://wdunderscores.test/2013/01/11/markup-and-formatting/">Read more…</a>`
 
 **Location:** `/inc/hooks/excerpt-more.php`
 
@@ -269,7 +281,7 @@ Filters WYSIWYG content with the_content filter.
 
 **Usage:**
 
-``` php
+```php
 function get_post_content( $content ) {
  return ! empty( $content ) ? $content : false;
 }
@@ -287,7 +299,7 @@ Add custom mime types to allow for uploading SVG images.
 
 **Usage:**
 
-``` php
+```php
 function custom_mime_types( $mimes ) {
  $mimes['svg']  = 'image/svg+xml';
  $mimes['svgz'] = 'image/svg+xml';
@@ -308,7 +320,7 @@ Adds SVG definitions to the footer so they can be displayed via our SVG template
 
 **Usage:**
 
-``` php
+```php
 function include_svg_icons() {
  // Define SVG sprite file.
  $svg_icons = get_template_directory() . '/build/images/icons/sprite.svg';
@@ -364,7 +376,7 @@ Disables wpautop to remove empty p tags in rendered Gutenberg blocks.
 
 **Usage:**
 
-``` php
+```php
 function disable_wpautop_for_gutenberg() {
  // If we have blocks in place, don't add wpautop.
  if ( has_filter( 'the_content', 'wpautop' ) && has_blocks() ) {
