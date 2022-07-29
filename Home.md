@@ -23,7 +23,7 @@ If you want to keep it simple, head over to [https://wdunderscores.com](https://
 
 <!-- If you want to set me up manually: -->
 
-1. [Download](https://github.com/WebDevStudios/wd_s/archive/main.zip) and extract the zip into your `wp-content/themes` directory and rename `wd_s` to fit your needs.
+1. [Download](https://github.com/WebDevStudios/wd_s/archive/main.zip) and extract the zip into your `wp-content/themes` folder and rename `wd_s` to fit your needs.
 
 2. Find & Replace
 
@@ -104,7 +104,7 @@ If you've used PHP Namespaces in the past, you know what to do. If they're new t
 
 ### How to add a new function to wd_s
 
-As mentioned above, create a new file inside a folder in the `/inc` directory with a descriptive name, then add your function to that file.
+As mentioned above, create a new file inside a folder in the `/inc` folder with a descriptive name, then add your function to that file.
 
 Above the function, add the namespace declaration: `namespace WebDevStudios\wd_s;` (or whatever you have customized it to).
 
@@ -126,7 +126,7 @@ And you're done! Your newly-added function has now been called inside your file.
 
 ## Installation
 
-1. From the command line, change directories to your new theme directory
+1. From the command line, change folders to your new theme folder
 
 ```bash
 cd /your-project/wordpress/wp-content/themes/your-theme
