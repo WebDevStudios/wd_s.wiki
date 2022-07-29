@@ -49,6 +49,33 @@ If you've used wd_s in the past, you may notice that some things have changed; a
 
 wd_s still works as it did previously, with all of the same functions available to you. However, most files inside the newly organized folders contain only a single function. This improves the clarity on what each function's purpose is, as well as avoids merge conflicts if you have a team working on a project using this theme.
 
+## Included `PHP` Files
+
+Use the `/inc` folder to declare any theme functionality. All files in this folder are imported inside of `functions.php`.
+
+## Folders
+
+The `/inc` folder is organized into subfolders based on the functionality/purpose of the code. These folders can be modified as needed, but the following structure is recommended:
+
+```text
+inc/
+└─── customizer/    (functions relating to the theme customizer)
+└─── functions/     (general functions that don't fit into any other folder)
+└─── hooks/         (theme hooks)
+└─── post-types/    (theme post type registrations & functions)
+└─── scaffolding/   (theme scaffolding functions)
+└─── setup/         (functions relating to the theme setup)
+└─── shortcodes/    (shortcode registrations)
+└─── template-tags/ (functions that render markup for use in theme templates)
+└─── README.md
+```
+
+## Filenames
+
+As a general rule, each `.php` file should contain a single function/action which should match the name of the file (replacing underscores with hyphens in the filename).
+
+For example, `function demo_function() {...}` would be declared in a file named `demo-function.php` and stored inside an appropriate `/inc` subfolder.
+
 ### Adding New Functions
 
 To add a new function to wd_s, simply decide where it makes most sense for it to be placed.
