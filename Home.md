@@ -98,7 +98,7 @@ The goal was to use action words where possible to indicate what the function wa
 
 ### The Fine Print
 
-We've moved away from function prefixing (`_s_` or `wd_s_`) as a means to avoid function naming collions and have adopted a more modern approach. You can find more information (Highly recommended reading) about PHP namespaces at Sal Ferrarello's blog [here](https://salferrarello.com/php-namespaces/) and [here](https://salferrarello.com/wordpress-hooks-and-php-namespaces/).
+We've moved away from function prefixing (`_s_` or `wd_s_`) as a means to avoid function naming collisions and have adopted a more modern approach. You can find more information (Highly recommended reading) about PHP namespaces at Sal Ferrarello's blog [here](https://salferrarello.com/php-namespaces/) and [here](https://salferrarello.com/wordpress-hooks-and-php-namespaces/).
 
 If you've used PHP Namespaces in the past, you know what to do. If they're new to you, read more below.
 
